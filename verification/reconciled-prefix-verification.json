@@ -1,0 +1,10 @@
+{
+  "scope": "fixed reconciled prefix",
+  "ledgerCount": 1069,
+  "paymentCounts": {
+    "successful": 531,
+    "reverted": 9
+  },
+  "independentPythonCalldataAndTransferChecksPassed": true,
+  "finalCollectionComplete": false
+}

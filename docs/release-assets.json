@@ -1,0 +1,16 @@
+[
+  {
+    "name": "receipt-evidence-recovery.zip",
+    "bytes": 841755787,
+    "sha256": "4f977cd6eff7be2baef0cd0d385aaa7cbde5c4822ec17d19773533c2abe8f278",
+    "blocks": 7264,
+    "records": 7266
+  },
+  {
+    "name": "receipt-evidence-instrumented.zip",
+    "bytes": 331856203,
+    "sha256": "3741cf08cd3bbf235627699ce1e81784dbe3ccbdb460ddb906cd332f89546534",
+    "blocks": 2122,
+    "records": 2124
+  }
+]

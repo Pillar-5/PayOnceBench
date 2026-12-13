@@ -1,0 +1,18 @@
+{
+  "component_directory": "component",
+  "component_episodes": 160,
+  "component_input_sha256": "6f79a00d8ee27cffb547e1ff3e61997a1eee3580e552098ec50d3929cabdda2c",
+  "checks": 3256,
+  "paid_collection_complete": true,
+  "paid_episodes": 1008,
+  "original_release_modified": false,
+  "python": "3.13.15",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "openpyxl": "3.1.5",
+  "analysis_sha256": "d096d1ca3bb675cb88ff0e22f47ac86573f5c9c40af324b570f83e6c35a2df0f",
+  "detailed_reports_sha256": "a9a6c56a3913782f3eeb95b5af95d84306e48c28f2d42eccc279125b70ddf513",
+  "interruption_metadata_sha256": "ce906bcafc480ebedf6dc3f6903f000b60af7b5224e69b1cc448b92768029203",
+  "evidence_oracle_sha256": "4cdc8874fe3e5378b50253f95abfc82554dad9784c8fd7b4536b16f3e2176e50",
+  "frozen_analysis_sha256": "8cea8da24bd2345d475fd3eb812d21dcd34f98a8970332f2b3e7712066dbd41d"
+}

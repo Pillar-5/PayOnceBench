@@ -1,0 +1,39 @@
+{
+  "main_outcomes": [
+    "main_arms.csv"
+  ],
+  "failure_decomposition": [
+    "failure_categories.csv"
+  ],
+  "fault_matrix": [
+    "main_conditions.csv"
+  ],
+  "blocks_latency": [
+    "main_blocks.csv",
+    "latency.csv"
+  ],
+  "stress_correctness": [
+    "stress_cells.csv"
+  ],
+  "actual_cost_regimes": [
+    "payment_gas_regimes.csv"
+  ],
+  "fault_exposure": [
+    "fault_exposure.csv"
+  ],
+  "matching_selection": [
+    "matched_vs_unmatched.csv"
+  ],
+  "duplicate_authorization_origins": [
+    "duplicate_origins.csv"
+  ],
+  "completion_horizons": [
+    "completion_horizons.csv"
+  ],
+  "condition_effects": [
+    "stratified_effects.csv"
+  ],
+  "operational_timeline": [
+    "collection_timeline.csv"
+  ]
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "block_differences": [
+      0.010416666666666657,
+      -0.03125,
+      0.0,
+      -0.041666666666666685,
+      -0.041666666666666685
+    ],
+    "contrast": "B0 AI - deterministic",
+    "difference": -0.020833333333333343,
+    "exact_two_sided_p": 0.25,
+    "leave_one_block_out_max": -0.015625000000000007,
+    "leave_one_block_out_min": -0.028645833333333343,
+    "sign_arrangements": 32
+  },
+  {
+    "block_differences": [
+      0.0,
+      -0.05208333333333334,
+      -0.020833333333333343,
+      -0.04166666666666666,
+      -0.03125
+    ],
+    "contrast": "B1 AI - deterministic",
+    "difference": -0.029166666666666667,
+    "exact_two_sided_p": 0.125,
+    "leave_one_block_out_max": -0.0234375,
+    "leave_one_block_out_min": -0.036458333333333336,
+    "sign_arrangements": 32
+  },
+  {
+    "block_differences": [
+      -0.02083333333333337,
+      -0.0625,
+      -0.04166666666666663,
+      -0.08333333333333337,
+      -0.04166666666666663
+    ],
+    "contrast": "B2 AI - deterministic",
+    "difference": -0.05,
+    "exact_two_sided_p": 0.0625,
+    "leave_one_block_out_max": -0.04166666666666666,
+    "leave_one_block_out_min": -0.05729166666666666,
+    "sign_arrangements": 32
+  },
+  {
+    "block_differences": [
+      0.0,
+      -0.020833333333333343,
+      -0.020833333333333343,
+      0.010416666666666685,
+      -0.010416666666666657
+    ],
+    "contrast": "AI B1 - B0",
+    "difference": -0.008333333333333331,
+    "exact_two_sided_p": 0.375,
+    "leave_one_block_out_max": -0.005208333333333329,
+    "leave_one_block_out_min": -0.013020833333333336,
+    "sign_arrangements": 32
+  },
+  {
+    "block_differences": [
+      0.7291666666666666,
+      0.7395833333333334,
+      0.7291666666666667,
+      0.7083333333333333,
+      0.7708333333333334
+    ],
+    "contrast": "AI B2 - B1",
+    "difference": 0.7354166666666667,
+    "exact_two_sided_p": 0.0625,
+    "leave_one_block_out_max": 0.7421875,
+    "leave_one_block_out_min": 0.7265625,
+    "sign_arrangements": 32
+  },
+  {
+    "block_differences": [
+      0.7291666666666666,
+      0.71875,
+      0.7083333333333334,
+      0.71875,
+      0.7604166666666667
+    ],
+    "contrast": "AI B2 - B0",
+    "difference": 0.7270833333333334,
+    "exact_two_sided_p": 0.0625,
+    "leave_one_block_out_max": 0.7317708333333334,
+    "leave_one_block_out_min": 0.71875,
+    "sign_arrangements": 32
+  },
+  {
+    "block_differences": [
+      0.010416666666666657,
+      0.0,
+      0.0,
+      0.010416666666666657,
+      -0.020833333333333343
+    ],
+    "contrast": "deterministic B1 - B0",
+    "difference": -5.551115123125783e-18,
+    "exact_two_sided_p": 1.0,
+    "leave_one_block_out_max": 0.005208333333333329,
+    "leave_one_block_out_min": -0.0026041666666666713,
+    "sign_arrangements": 32
+  },
+  {
+    "block_differences": [
+      0.75,
+      0.75,
+      0.75,
+      0.75,
+      0.78125
+    ],
+    "contrast": "deterministic B2 - B1",
+    "difference": 0.75625,
+    "exact_two_sided_p": 0.0625,
+    "leave_one_block_out_max": 0.7578125,
+    "leave_one_block_out_min": 0.75,
+    "sign_arrangements": 32
+  },
+  {
+    "block_differences": [
+      0.7604166666666666,
+      0.75,
+      0.75,
+      0.7604166666666666,
+      0.7604166666666666
+    ],
+    "contrast": "deterministic B2 - B0",
+    "difference": 0.75625,
+    "exact_two_sided_p": 0.0625,
+    "leave_one_block_out_max": 0.7578125,
+    "leave_one_block_out_min": 0.7552083333333333,
+    "sign_arrangements": 32
+  }
+]

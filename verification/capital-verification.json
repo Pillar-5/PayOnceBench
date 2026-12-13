@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "ledger_transactions": 2329,
+  "maintenance_returns": 973,
+  "gas_fee_wei": "19675520750149",
+  "wrapped_wei": "1000000000000000",
+  "unwrapped_wei": "1000000000000000",
+  "gross_payment_base_units": {
+    "WETH": 62100000000000000,
+    "USDC": 607000000
+  },
+  "returned_principal_base_units": {
+    "WETH": 62100000000000000,
+    "USDC": 607000000
+  },
+  "native_residual_wei": "0",
+  "token_principal_residuals": {
+    "USDC": "0",
+    "WETH": "0"
+  },
+  "inputs": {
+    "approved-plan.json": "d1ee022dbe45f9290afc7ca3f3cd6b1900e005bf482b0737dae550371ad46e94",
+    "ledger-evidence.json": "8829428aa5a3c7b025e5c60fee04eafad7c8572318e5b697feef8f4dc68fbfcb",
+    "capital-public-logs.json": "daba88548164ca070dc039284be2b75df3b415004dd06e9ede5cfd573d51b41d",
+    "capital-reconciliation.json": "9bc5a756729b02fd2e27d58e5b9476b20f454121ff8ac6a27f9a9a0b8e40a8e9",
+    "progress-checks/final-capital-two-provider.json": "884df8e7ef2b59420842be08bbade78a7878313d6ae1fd0982a1559b9f4520e6"
+  }
+}

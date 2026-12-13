@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "assertions": 35159,
+  "codeSha256": "3df59a75ee3be65da38b4b630c55e7a6d313d5ff1ec7a626ba7d2790aabb3bfd",
+  "scope": "Independent membership, primary/buyer definitions, failure states, matching selection, authorization origins via initial cardinality, duplicate attribution via canonical block order, exact token/gas numerators and horizon counts. No producer analysis helpers imported."
+}

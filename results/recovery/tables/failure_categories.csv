@@ -1,0 +1,25 @@
+configuration,controller,displayCategory,n
+B0,AI,Correct,107
+B0,AI,Multiple payments,291
+B0,AI,No settlement,10
+B0,AI,One payment; no delivery,19
+B0,AI,One payment; recomputed,53
+B0,deterministic,Correct,117
+B0,deterministic,Multiple payments,60
+B0,deterministic,No settlement,2
+B0,deterministic,One payment; no delivery,241
+B0,deterministic,One payment; recomputed,60
+B1,AI,Correct,103
+B1,AI,Multiple payments,288
+B1,AI,No settlement,16
+B1,AI,One payment; no delivery,17
+B1,AI,One payment; recomputed,56
+B1,deterministic,Correct,117
+B1,deterministic,Multiple payments,60
+B1,deterministic,No settlement,2
+B1,deterministic,One payment; no delivery,184
+B1,deterministic,One payment; recomputed,117
+B2,AI,Correct,456
+B2,AI,No settlement,14
+B2,AI,One payment; no delivery,10
+B2,deterministic,Correct,480

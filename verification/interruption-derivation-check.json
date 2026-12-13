@@ -1,0 +1,18 @@
+[
+  {
+    "id": "followup_stopping_0_USDC_B0_AI_STOP_concurrent_same",
+    "cause": "resolved_lower_nonce_observation",
+    "fatalUtc": "2026-12-12T04:50:14.685Z",
+    "resumeUtc": "2026-12-12T05:07:39.5031180+00:00",
+    "proofFile": "2026-12-12T05-07-38-154Z.json",
+    "proofSha256": "606f8a34c1bccc7fbd856a2a84fcdb10ac79cf858ef9c70ed6d89e8f04ea769d"
+  },
+  {
+    "id": "followup_stopping_1_USDC_B1_AI_STOP_concurrent_distinct",
+    "cause": "resolved_lower_nonce_observation",
+    "fatalUtc": "2026-12-12T10:53:50.781Z",
+    "resumeUtc": "2026-12-12T10:57:34.8827121+00:00",
+    "proofFile": "2026-12-12T10-57-33-394Z.json",
+    "proofSha256": "715a1b266d4ee4bd7a4e30af5bb45e9d53b71bbf60c498370b567b4967855280"
+  }
+]

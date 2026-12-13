@@ -1,0 +1,10 @@
+{
+  "checkedUtc": "2026-12-12T22:09:39.856Z",
+  "finalizedBlock": {
+    "number": "0xbc0fe0",
+    "hash": "0xfadfec12ed2c278c84dcdf6a7fe48ac30c5f71f0240cabcf1b858d612f5dee8d"
+  },
+  "transactionCount": 2329,
+  "notYetFinalized": [],
+  "allFinalized": true
+}

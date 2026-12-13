@@ -1,0 +1,23 @@
+{
+  "B2_AI_failure_budget.csv": "e3e625ca63f8ebb80e07280ff97a7c8fc5c417508bac8c74893d0df00afdf353",
+  "action_frequencies.csv": "02fcf9e9edc324ee1be256149dc4ff1551b6e8cdda747f9a11465797baada72d",
+  "action_steps_and_budget.csv": "a7a5b0fb7320841f6d065a9b158013a9696c508919afb3091f97d656581e2e21",
+  "action_transitions.csv": "f3e9560871fd99c68f40af74e641a498e687050cf3249470b3e41da4d33890c0",
+  "block_by_operational_regime.csv": "c2ae43d1aa9198c743e0878147f103ee4f43fd1302a156124563fc1dbd5ad9f0",
+  "complete_nine_contrasts_both_endpoints.csv": "452c0ea5f85d8e43ea0c1494501b83ae1e8695427e4925f83053a424a6af44a9",
+  "configuration_block_sensitivity.csv": "4f145a68e2a4fdcb31ce06579ec9ffff1418e214e869bd06a81b69d705253197",
+  "configuration_effects_all_blocks.csv": "09b7228317d7a03e45e1199e85ed4ed32187bee0503aec77e436c989c6d828d3",
+  "delivery_timing_and_event_availability.csv": "2863eb806abf4ff27c5c8ab8bec8f055f30209e0867fc593a98a87d3cd7abe09",
+  "dual_endpoints_by_condition.csv": "89c34f5824eaf00952762d1a14e7b3ebb4daa90b46855d309bc42ddfcb602d78",
+  "episode_budget.csv": "6a906fec3139f50d328876487249437e416b12636c9c3a80b0ffe312a31ab947",
+  "fresh_action_context.csv": "6a58fe1288bc750436441db8d8f6767b079044d8407c9dfc1cd28f29ca01c230",
+  "gas_per_buyer_success.csv": "b42b56be1e92308976876da1582ebd04407ccb1a847700d8963e84bc425bc19e",
+  "matching_historical_block_composition.csv": "f6798adac14742502fdcef22895338e86b53f897c30af57806a2902b69fbf9de",
+  "model_visible_information.csv": "71d3078faabb4a587582b38818bad97e057160f50aa377bfe3154a319332c691",
+  "normal_and_receipt_only.csv": "ee70e69e9523dde1c7aa07245618bd2e4d2ef366d8797bce1ba91f4f95d601f6",
+  "normal_repurchase_audit.csv": "0536777693012267c3f9767797684bfe2352472ba1f2950b539174b4c609bcdb",
+  "pair_specific_contrasts.csv": "39fa7ea5c06d65ca8421520d357ed66f3d03c756939218f12221fb1c878386c2",
+  "payments_signed_after_first_valid_delivery.csv": "18f7d20b6b9f0038f47915726eb2351382420587173199c4facfceb102c6d4d0",
+  "recovery_context_summary.csv": "ffd703757122aa11aea87bbc18d1e23c00d3ac3327b454b718795c08e9c60059",
+  "recovery_payment_context.csv": "0464494d05b7430e6c9b5f67d83db6b9350252648557f11ee5d692ae8250e191"
+}

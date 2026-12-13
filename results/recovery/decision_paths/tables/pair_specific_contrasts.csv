@@ -1,0 +1,9 @@
+family,endpoint,contrast,n,both_success,neither_success,first_only,second_only,difference,conditional_exact_p,holm_family_p
+additional_pair_specific_four,correct,AI B2 - B1,377,81,20,274,2,0.7214854111405835,6.296821887123019e-79,1.8890465661369057e-78
+additional_pair_specific_four,correct,AI B1 - B0,376,64,289,11,12,-0.0026595744680851063,1.0,1.0
+additional_pair_specific_four,correct,deterministic B2 - B1,363,91,0,272,0,0.7493112947658402,2.635549485807631e-82,1.0542197943230523e-81
+additional_pair_specific_four,correct,deterministic B1 - B0,367,84,278,2,3,-0.0027247956403269754,1.0,1.0
+additional_pair_specific_four,buyerSuccess,AI B2 - B1,377,125,19,230,3,0.6021220159151194,3.0549050835234655e-64,1.2219620334093862e-63
+additional_pair_specific_four,buyerSuccess,AI B1 - B0,376,97,236,22,21,0.0026595744680851063,1.0,1.0
+additional_pair_specific_four,buyerSuccess,deterministic B2 - B1,363,175,0,188,0,0.5179063360881543,5.0978941156238473e-57,1.5293682346871542e-56
+additional_pair_specific_four,buyerSuccess,deterministic B1 - B0,367,133,182,48,4,0.11989100817438691,1.3065282189472782e-10,2.6130564378945564e-10

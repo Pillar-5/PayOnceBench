@@ -1,0 +1,15 @@
+{
+  "chainId": 11155111,
+  "wallet": "0x67a402B8E29b9778992C92fdbacc176DF529899C",
+  "recipient": "0xe8aCbFbc85EA546123a5726cdBa0149A1dB32aDD",
+  "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+  "settlementProxy": "0x402085c248EeA27D92E8b30b2C58ed07f9E20001",
+  "pilotPurchases": 96,
+  "mainPurchases": 2880,
+  "stressPurchases": 180,
+  "protocolSha256": "5aafcb490a61fad9fea23ca63b5a48570eb2ccdc1e624ce2ca2027d3c6f44715",
+  "packageLockSha256": "f7b2eca93ed4cc81a62e5f4aa21cc194131efaf1e47303186951bfbfe9fbee6f",
+  "modelDigest": "9501842937a616541025018275fe208d53d3210ab33946324090501ec488ebd5",
+  "modelWeightSha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+  "ollamaVersion": "0.34.4"
+}

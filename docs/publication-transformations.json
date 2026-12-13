@@ -1,0 +1,20 @@
+[
+  {
+    "path": "experiment/runtime-model.json",
+    "source_sha256": "9443463cdd476525b6c866af7d06fa1c3d6243fec259095c9fbb0bf9733ced25",
+    "public_sha256": "c0c6e3861780418ff1537d7f27d8c0155955c79db8ddfe4b2f177bb774eff595",
+    "transformation": "host path prefix replaced"
+  },
+  {
+    "path": "data/recovery/reproducibility.zip!approved-plan.json",
+    "source_sha256": "bac5fb556f8c60ea38f31a08779fbc1e1a2d8ffaa2f51d5dd528411553bb06ca",
+    "public_sha256": "b777f5d243ded2f5dd75be49210ddc9a66b7b32d635b53ee76e0a9ab74e1e8c8",
+    "transformation": "host path prefix replaced"
+  },
+  {
+    "path": "data/instrumented/fatal.jsonl",
+    "source_sha256": "afcd4fe0c45f655778f8bf95968ab047b426ec7c6189667e42f29aea58d0f7ae",
+    "public_sha256": "1330e7ee21d294c6a2e6aaf3f36670906c6c052d8b27fa2a1e258078a3ab9f3b",
+    "transformation": "host path prefix replaced"
+  }
+]

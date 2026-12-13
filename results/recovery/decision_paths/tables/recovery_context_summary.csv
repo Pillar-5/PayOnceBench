@@ -1,0 +1,13 @@
+cohort,configuration,modelInformationState,payment_transactions,successful_transactions,excess_successful_debits,episodes_with_excess
+main,B0,ambiguous_or_insufficient_visible_evidence,214,213,211,211
+main,B0,settlement_success_communicated_no_delivery,10,10,10,10
+main,B0,validated_delivery_communicated,12,12,12,12
+main,B1,ambiguous_or_insufficient_visible_evidence,210,209,207,207
+main,B1,settlement_success_communicated_no_delivery,5,5,5,5
+main,B1,validated_delivery_communicated,21,21,21,21
+pilot,B0,ambiguous_or_insufficient_visible_evidence,5,5,5,5
+pilot,B0,settlement_success_communicated_no_delivery,1,1,1,1
+pilot,B0,validated_delivery_communicated,1,1,1,1
+pilot,B1,ambiguous_or_insufficient_visible_evidence,7,7,7,7
+pilot,B1,settlement_success_communicated_no_delivery,1,1,1,1
+pilot,B1,validated_delivery_communicated,1,1,1,1

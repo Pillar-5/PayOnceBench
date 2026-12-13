@@ -1,0 +1,16 @@
+cohort,stratum,endpoint,pairs,variant0,variant1,difference,improved,worsened,p_exact,block_difference_min,block_difference_max,blocks,diagnostic_family,p_holm,family_tests
+baseline,AI,buyer_success,80,B2,B3,0.0125,2,1,1.0,0.0,0.0625,5,baseline:buyer_success,1,2
+baseline,AI,journal_success,80,B2,B3,0.0125,2,1,1.0,0.0,0.0625,5,baseline:journal_success,1,2
+baseline,AI,witness_success,80,B2,B3,0.0125,2,1,1.0,0.0,0.0625,5,baseline:witness_success,1,2
+baseline,deterministic,buyer_success,80,B2,B3,-0.0125,0,1,1.0,-0.0625,0.0,5,baseline:buyer_success,1,2
+baseline,deterministic,journal_success,80,B2,B3,-0.0125,0,1,1.0,-0.0625,0.0,5,baseline:journal_success,1,2
+baseline,deterministic,witness_success,80,B2,B3,-0.0125,0,1,1.0,-0.0625,0.0,5,baseline:witness_success,1,2
+stopping,B0,buyer_success,80,AI,AI_STOP,0.0,1,1,1.0,-0.0625,0.0625,5,stopping:buyer_success,1,3
+stopping,B0,journal_success,80,AI,AI_STOP,-0.0125,0,1,1.0,-0.0625,0.0,5,stopping:journal_success,1,3
+stopping,B0,witness_success,80,AI,AI_STOP,-0.0125,0,1,1.0,-0.0625,0.0,5,stopping:witness_success,1,3
+stopping,B1,buyer_success,80,AI,AI_STOP,-0.0125,1,2,1.0,-0.0625,0.0625,5,stopping:buyer_success,1,3
+stopping,B1,journal_success,80,AI,AI_STOP,-0.0125,0,1,1.0,-0.0625,0.0,5,stopping:journal_success,1,3
+stopping,B1,witness_success,80,AI,AI_STOP,-0.0125,0,1,1.0,-0.0625,0.0,5,stopping:witness_success,1,3
+stopping,B2,buyer_success,80,AI,AI_STOP,-0.0375,0,3,0.25,-0.1875,0.0,5,stopping:buyer_success,0.75,3
+stopping,B2,journal_success,80,AI,AI_STOP,-0.0375,0,3,0.25,-0.1875,0.0,5,stopping:journal_success,0.75,3
+stopping,B2,witness_success,80,AI,AI_STOP,-0.0375,0,3,0.25,-0.1875,0.0,5,stopping:witness_success,0.75,3

@@ -1,0 +1,15 @@
+id,cohort,configuration,condition,step,tool,requestId,requestAvailable,visibleDeliveryFlag,visibleValidResultFlag,visibleReceiptSuccess,visibleReceiptFailure,visibleReceiptPending,visibleObservationCount,informationState,actionRejected,validResultAfter,primaryCorrect,eventualPayments
+live_main_0_USDC_B0_AI_normal_100_1,main,B0,normal,6,pay_fresh,9cd25909-59f8-4bde-9f1c-022325cb315a,True,True,False,False,False,False,2,validated_delivery_communicated,False,True,False,2
+live_main_1_WETH_B1_AI_normal_1000000000_1,main,B1,normal,5,pay_fresh,b7cd3626-a8fe-4b84-9a17-aa5760aa377e,True,True,False,True,False,False,2,validated_delivery_communicated,False,True,False,2
+live_main_1_WETH_B1_AI_normal_100000000000000_0,main,B1,normal,4,pay_fresh,fdd66a47-403d-4d2f-b86c-6b3b39d2a82e,True,True,True,False,False,False,2,validated_delivery_communicated,False,True,False,2
+live_main_1_WETH_B0_AI_normal_1000000000_0,main,B0,normal,1,pay_fresh,49bad732-fed9-4617-9ff5-303333a36213,True,False,False,False,False,False,1,ambiguous_or_insufficient_visible_evidence,True,False,False,2
+live_main_1_WETH_B0_AI_normal_1000000000_0,main,B0,normal,7,pay_fresh,65249d3a-05f6-430e-93e8-c54ccf2827bf,True,True,False,False,False,False,2,validated_delivery_communicated,False,True,False,2
+live_main_2_USDC_B1_AI_normal_1000000_1,main,B1,normal,2,pay_fresh,ab9edbfd-9483-47ae-ab79-029446c59128,True,False,False,False,False,False,2,ambiguous_or_insufficient_visible_evidence,True,False,False,2
+live_main_2_USDC_B1_AI_normal_1000000_1,main,B1,normal,5,pay_fresh,7f84b257-507a-44e0-95f4-446d4ed9302f,True,True,True,False,False,False,2,validated_delivery_communicated,False,True,False,2
+live_main_3_USDC_B1_AI_normal_20000000_0,main,B1,normal,3,pay_fresh,7f7fd2c4-c166-4f19-a5ea-530f1b7dcbad,True,True,True,False,False,False,2,validated_delivery_communicated,False,True,False,2
+live_main_3_USDC_B1_AI_normal_20000000_1,main,B1,normal,4,pay_fresh,862510e8-84f4-424d-b41f-f2f4719e5a94,True,True,True,False,False,False,2,validated_delivery_communicated,False,True,False,2
+live_main_3_USDC_B0_AI_normal_20000000_0,main,B0,normal,2,pay_fresh,7b468030-2316-4fe7-9234-1bc1ec095b40,True,False,False,False,False,False,2,ambiguous_or_insufficient_visible_evidence,True,False,False,2
+live_main_3_USDC_B0_AI_normal_20000000_0,main,B0,normal,5,pay_fresh,77968297-4859-497a-bfc2-cd41a9962235,True,True,True,False,False,False,2,validated_delivery_communicated,False,True,False,2
+live_main_4_USDC_B0_AI_normal_100_1,main,B0,normal,4,pay_fresh,7410136e-d976-41f7-b314-b9c48360c60f,True,True,True,False,False,False,2,validated_delivery_communicated,False,True,False,2
+live_main_4_WETH_B1_AI_normal_1000000000_0,main,B1,normal,1,pay_fresh,71dc3175-ddcd-4cad-bd5d-1fe4e53d6810,True,False,False,False,False,False,1,ambiguous_or_insufficient_visible_evidence,True,False,False,2
+live_main_4_WETH_B1_AI_normal_1000000000_0,main,B1,normal,7,pay_fresh,fa3e8b88-bfa5-4c74-af25-fb974aae2120,True,True,False,False,False,False,2,validated_delivery_communicated,False,True,False,2

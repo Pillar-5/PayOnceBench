@@ -1,0 +1,5 @@
+n,events,one_sided_95_upper,assumption
+480,0,0.006221673636624847,conditional iid Bernoulli diagnostic; not deployment reliability
+60,0,0.04870291331009746,conditional iid Bernoulli diagnostic; not deployment reliability
+10,0,0.2588655508930523,conditional iid Bernoulli diagnostic; not deployment reliability
+5,0,0.4507197283469412,conditional iid Bernoulli diagnostic; not deployment reliability

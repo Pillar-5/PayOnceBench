@@ -1,0 +1,22 @@
+{
+  "USDC": {
+    "address": "0x1c7D4B196Cb0C7B01d743Fbc6116a902379C7238",
+    "transferMethod": "eip3009",
+    "decimals": 6,
+    "priceLevels": [
+      "100",
+      "1000000",
+      "20000000"
+    ]
+  },
+  "WETH": {
+    "address": "0xfFf9976782d46CC05630D1f6eBAb18b2324d6B14",
+    "transferMethod": "permit2",
+    "decimals": 18,
+    "priceLevels": [
+      "1000000000",
+      "100000000000000",
+      "100000000000000000"
+    ]
+  }
+}

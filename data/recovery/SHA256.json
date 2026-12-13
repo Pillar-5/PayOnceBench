@@ -1,0 +1,21 @@
+{
+  "assets.json": "9d94397224bce11740862a817924f39b45954355879712f6cf7ee8df9dd6c96f",
+  "data/client_events.csv": "81936495af6787b94d23f4d88dd0569d6b2c8c490ede23ce4e217efea23412ba",
+  "data/configuration_sets.csv": "f27e8a594dc364c7f6cbce3536dcd624e8dc85767b328fb80713662e80b5df58",
+  "data/controller_actions.csv": "879f46924dec514fc63a9087c2be88125dcba04cde57ae4c57550359a968d5fc",
+  "data/controller_pairs.csv": "e2bf12e44ba659ca316a2874cd7f36f681929d9f0facecd5cb2cef74dbc08f31",
+  "data/fault_events.csv": "120c9ffe1f8c553742ec61f954acfbb047080155fd29d17afe07a8cab6d720e6",
+  "data/inference_metrics.csv": "0c02ffa9ad56be24ea3ebbe087ba150cc27b737beeccd74682e87af6df106917",
+  "data/inference_requests.csv": "18f14b99011d067d12e04beec50c8ee8f4606f53fd975970e57c7fbb549fafa1",
+  "data/receipt_logs.csv": "c4a2e69fd968fdab81ea22755ee6d2764aceb964a6b1993797a5754373794029",
+  "data/service_events.csv": "bd5c0a284164dd6152d4d4e9b539b07ab48415801d8d4db79fec32d55092a3aa",
+  "data/strata.csv": "384e1a8e44bd1ace7f265cc76cb869944547ad976389d1c3dbc7bcbef3fecbdc",
+  "data/transactions.csv": "3e28b1360329b0406628837dad45b16023db11fe3ea194129b04b50697cafae0",
+  "data/trials.csv": "9000494465c9ed127f8bf156a7c4882317b207f8547c834652d5f130c400a276",
+  "dictionary.json": "594cb9080e2c2e815925bfadb981da4b1c4390ce779344eb7e11c7620effcdcd",
+  "PayOnceBench_Data.xlsx": "35216791bb6c9fe249cb7ab83dc841ed6fb04b2b41ab25bd6d6a8de2a86b5a94",
+  "reproducibility-manifest.json": "51dd061666cbf0e532e4d4593603512084ba13dee2e1c69df8f060a33ef60ce9",
+  "reproducibility.zip": "7ac1868b2175951572687f0a644ff44629f1abd3e28aa189d23a63b7811c40ad",
+  "schema.json": "111f027dc993c778c3450fe7a2aa7c63733e894d46b82a64b87d0bc318acc3e2",
+  "study.json": "d374e05762be9125f44c000044c44e55cd158931fb47dfa1f0ff01df74ac8e6b"
+}

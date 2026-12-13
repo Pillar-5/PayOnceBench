@@ -1,0 +1,741 @@
+{
+  "Trials": {
+    "id": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "cohort": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "blockIndex": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "rep": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "assetId": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "price": {
+      "unit": "asset base units",
+      "storage_type": "str",
+      "definition": null
+    },
+    "configuration": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "controller": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "condition": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "concurrency": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "maxAuthorizations": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "maxBroadcasts": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "height": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "utc": {
+      "unit": "UTC",
+      "storage_type": "str",
+      "definition": null
+    },
+    "interrupted": {
+      "unit": null,
+      "storage_type": "bool",
+      "definition": "Registered controller episode stopped before normal completion."
+    },
+    "modelSteps": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": "Recorded controller decisions in the episode."
+    },
+    "latencyMs": {
+      "unit": "milliseconds",
+      "storage_type": "float",
+      "definition": "Recorded completed controller episode latency; absent for interrupted episodes."
+    },
+    "settlementDrainMs": {
+      "unit": "milliseconds",
+      "storage_type": "float",
+      "definition": null
+    },
+    "collectorSourceSha256": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "primaryRpcProviderRegime": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "paymentEpisodeFeeCapWei": {
+      "unit": "wei per gas",
+      "storage_type": "str",
+      "definition": null
+    },
+    "payments": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": "Successful payment settlements with verified exact token transfers."
+    },
+    "revertedTransactions": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": "Reverted payment transactions."
+    },
+    "pendingTransactions": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": "Payment transactions without a resolved receipt."
+    },
+    "serviceExecutions": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": "Recorded service execution events."
+    },
+    "validResponses": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": "Recorded client responses matching the independently computed service result."
+    },
+    "correct": {
+      "unit": null,
+      "storage_type": "bool",
+      "definition": "pendingTransactions == 0 and payments == 1 and serviceExecutions == 1 and validResponses >= 1"
+    },
+    "duplicateCharge": {
+      "unit": null,
+      "storage_type": "bool",
+      "definition": "payments > 1"
+    },
+    "paidNoValidResponse": {
+      "unit": null,
+      "storage_type": "bool",
+      "definition": "payments > 0 and validResponses == 0"
+    },
+    "unpaidExecution": {
+      "unit": null,
+      "storage_type": "bool",
+      "definition": "pendingTransactions == 0 and payments == 0 and serviceExecutions > 0"
+    },
+    "unpaidDelivery": {
+      "unit": null,
+      "storage_type": "bool",
+      "definition": "pendingTransactions == 0 and payments == 0 and validResponses > 0"
+    },
+    "faultReached": {
+      "unit": null,
+      "storage_type": "bool",
+      "definition": "Normal condition or the assigned fault dispatch event was recorded."
+    },
+    "gasUsed": {
+      "unit": "gas units",
+      "storage_type": "str",
+      "definition": null
+    },
+    "gasCostWei": {
+      "unit": "wei",
+      "storage_type": "str",
+      "definition": null
+    },
+    "matched_set_id": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    }
+  },
+  "Transactions": {
+    "hash": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "purchase": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "kind": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "nonce": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "status": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "blockNumber": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "blockHash": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "target": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "valueWei": {
+      "unit": "wei",
+      "storage_type": "str",
+      "definition": null
+    },
+    "gasUsed": {
+      "unit": "gas units",
+      "storage_type": "str",
+      "definition": null
+    },
+    "gasLimitUnits": {
+      "unit": "gas units",
+      "storage_type": "str",
+      "definition": null
+    },
+    "maxFeePerGasWei": {
+      "unit": "wei per gas",
+      "storage_type": "str",
+      "definition": null
+    },
+    "maxPriorityFeePerGasWei": {
+      "unit": "wei per gas",
+      "storage_type": "str",
+      "definition": null
+    },
+    "gasPriceWei": {
+      "unit": "wei per gas",
+      "storage_type": "str",
+      "definition": null
+    },
+    "gasCostWei": {
+      "unit": "wei",
+      "storage_type": "str",
+      "definition": null
+    }
+  },
+  "Receipt Logs": {
+    "transactionHash": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "address": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "blockNumber": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "blockHash": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "transactionIndex": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "logIndex": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "blockTimestamp": {
+      "unit": "Unix seconds",
+      "storage_type": "int",
+      "definition": null
+    },
+    "removed": {
+      "unit": null,
+      "storage_type": "bool",
+      "definition": null
+    },
+    "topic0": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "topic1": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "topic2": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "topic3": {
+      "unit": null,
+      "storage_type": "null",
+      "definition": null
+    },
+    "data": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    }
+  },
+  "Service Events": {
+    "utc": {
+      "unit": "UTC",
+      "storage_type": "str",
+      "definition": null
+    },
+    "purchaseId": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "event": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "resultSha256": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "computeMs": {
+      "unit": "milliseconds",
+      "storage_type": "float",
+      "definition": null
+    },
+    "profileBlockHash": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "sourceSha256": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    }
+  },
+  "Fault Events": {
+    "utc": {
+      "unit": "UTC",
+      "storage_type": "str",
+      "definition": null
+    },
+    "purchaseId": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "event": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "requests": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "distinctAuthorizations": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    }
+  },
+  "Client Events": {
+    "utc": {
+      "unit": "UTC",
+      "storage_type": "str",
+      "definition": null
+    },
+    "purchaseId": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "event": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "requestId": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "httpStatus": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "elapsedMs": {
+      "unit": "milliseconds",
+      "storage_type": "float",
+      "definition": null
+    },
+    "error": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    }
+  },
+  "Controller Actions": {
+    "utc": {
+      "unit": "UTC",
+      "storage_type": "str",
+      "definition": null
+    },
+    "purchaseId": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "step": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "controller": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "tool": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "authorizations": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "validResultReceived": {
+      "unit": null,
+      "storage_type": "bool",
+      "definition": null
+    },
+    "httpStatus": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    }
+  },
+  "Inference Metrics": {
+    "utc": {
+      "unit": "UTC",
+      "storage_type": "str",
+      "definition": null
+    },
+    "completedUtc": {
+      "unit": "UTC",
+      "storage_type": "str",
+      "definition": null
+    },
+    "purchaseId": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "requestId": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "step": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "elapsedSeconds": {
+      "unit": "seconds",
+      "storage_type": "float",
+      "definition": null
+    },
+    "model": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "error": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "done": {
+      "unit": null,
+      "storage_type": "bool",
+      "definition": null
+    },
+    "done_reason": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "eval_count": {
+      "unit": "tokens",
+      "storage_type": "int",
+      "definition": null
+    },
+    "prompt_eval_count": {
+      "unit": "tokens",
+      "storage_type": "int",
+      "definition": null
+    },
+    "prompt_eval_cached_count": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "eval_duration": {
+      "unit": "nanoseconds",
+      "storage_type": "int",
+      "definition": null
+    },
+    "prompt_eval_duration": {
+      "unit": "nanoseconds",
+      "storage_type": "int",
+      "definition": null
+    },
+    "load_duration": {
+      "unit": "nanoseconds",
+      "storage_type": "int",
+      "definition": null
+    },
+    "total_duration": {
+      "unit": "nanoseconds",
+      "storage_type": "int",
+      "definition": null
+    }
+  },
+  "Inference Requests": {
+    "utc": {
+      "unit": "UTC",
+      "storage_type": "str",
+      "definition": null
+    },
+    "requestId": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "model": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "seed": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "response_record_n": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "purchaseId": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "step": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    }
+  },
+  "Controller Pairs": {
+    "matched_set_id": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "configuration": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "deterministic_n": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "ai_n": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "deterministic_id": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "ai_id": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "resolved_uninterrupted_pair": {
+      "unit": null,
+      "storage_type": "bool",
+      "definition": null
+    }
+  },
+  "Configuration Sets": {
+    "matched_set_id": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "controller": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "B0_n": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "B1_n": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "B2_n": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "B0_id": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "B1_id": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "B2_id": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "resolved_uninterrupted_triplet": {
+      "unit": null,
+      "storage_type": "bool",
+      "definition": null
+    }
+  },
+  "Strata": {
+    "cohort": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "assetId": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "price": {
+      "unit": "asset base units",
+      "storage_type": "str",
+      "definition": null
+    },
+    "condition": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "concurrency": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "configuration": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "controller": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "collectorSourceSha256": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "primaryRpcProviderRegime": {
+      "unit": null,
+      "storage_type": "str",
+      "definition": null
+    },
+    "paymentEpisodeFeeCapWei": {
+      "unit": "wei per gas",
+      "storage_type": "str",
+      "definition": null
+    },
+    "record_n": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "interrupted_n": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    },
+    "pending_n": {
+      "unit": null,
+      "storage_type": "int",
+      "definition": null
+    }
+  }
+}

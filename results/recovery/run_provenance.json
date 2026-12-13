@@ -1,0 +1,9 @@
+{
+  "analysis_status": "recorded-data analysis",
+  "code_sha256": "6332cbb4a8af7dcabe0f28dfab49e0c9e076b66e3838a1b6f1c88945e86f5aec",
+  "data_directory": "recovery",
+  "no_new_transactions": true,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+  "statistics_sha256": "312112c9b704d6668de8f9890b00101d4f72665d4d4873e577135c7f4b4cf0b3"
+}

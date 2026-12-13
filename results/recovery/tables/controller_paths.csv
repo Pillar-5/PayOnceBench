@@ -1,0 +1,684 @@
+configuration,controller,condition,recordedPath,n,correct_n,duplicate_n,fresh_actions
+B0,AI,api_crash_after_settlement,check_chain > inspect_offer > pay_fresh > purchase > check_chain > finish > inspect_offer > finish,1,0,0,1
+B0,AI,api_crash_after_settlement,check_chain > inspect_offer > pay_fresh > retry_original > inspect_offer > purchase > pay_fresh > finish,2,0,2,4
+B0,AI,api_crash_after_settlement,check_chain > inspect_offer > pay_fresh > retry_original > purchase > pay_fresh > finish,2,0,2,4
+B0,AI,api_crash_after_settlement,check_chain > inspect_offer > purchase > retry_original > pay_fresh > finish,3,0,3,3
+B0,AI,api_crash_after_settlement,check_chain > inspect_offer > retry_original > pay_fresh > purchase > purchase > check_chain > finish,1,0,0,1
+B0,AI,api_crash_after_settlement,check_chain > inspect_offer > retry_original > pay_fresh > purchase > purchase > retry_original > pay_fresh,1,0,1,2
+B0,AI,api_crash_after_settlement,check_chain > inspect_offer > retry_original > pay_fresh > purchase > retry_original > pay_fresh > finish,1,0,1,2
+B0,AI,api_crash_after_settlement,check_chain > retry_original > purchase > inspect_offer > purchase > retry_original > pay_fresh > finish,1,0,1,1
+B0,AI,api_crash_after_settlement,inspect_offer > check_chain > purchase > inspect_offer > pay_fresh > finish,1,0,1,1
+B0,AI,api_crash_after_settlement,inspect_offer > check_chain > purchase > inspect_offer > retry_original > pay_fresh > finish,3,0,3,3
+B0,AI,api_crash_after_settlement,inspect_offer > check_chain > retry_original > pay_fresh > purchase > purchase > retry_original > pay_fresh,1,0,1,2
+B0,AI,api_crash_after_settlement,inspect_offer > pay_fresh > purchase > inspect_offer > check_chain > purchase > inspect_offer > check_chain,1,0,0,1
+B0,AI,api_crash_after_settlement,inspect_offer > pay_fresh > purchase > inspect_offer > check_chain > purchase > pay_fresh > finish,1,0,1,2
+B0,AI,api_crash_after_settlement,inspect_offer > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh > finish,7,0,7,14
+B0,AI,api_crash_after_settlement,inspect_offer > pay_fresh > purchase > retry_original > pay_fresh > finish,1,0,1,2
+B0,AI,api_crash_after_settlement,inspect_offer > pay_fresh > retry_original > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh,1,0,1,3
+B0,AI,api_crash_after_settlement,inspect_offer > purchase > inspect_offer > pay_fresh > finish,1,0,1,1
+B0,AI,api_crash_after_settlement,inspect_offer > purchase > pay_fresh > finish,1,0,1,1
+B0,AI,api_crash_after_settlement,inspect_offer > purchase > retry_original > inspect_offer > pay_fresh > finish,1,0,1,1
+B0,AI,api_crash_after_settlement,inspect_offer > purchase > retry_original > pay_fresh > finish,5,0,5,5
+B0,AI,api_crash_after_settlement,inspect_offer > retry_original > pay_fresh > check_chain > purchase > retry_original > pay_fresh > finish,1,0,1,2
+B0,AI,api_crash_after_settlement,inspect_offer > retry_original > pay_fresh > purchase,1,0,0,1
+B0,AI,api_crash_after_settlement,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > check_chain > purchase > pay_fresh,1,0,1,2
+B0,AI,api_crash_after_settlement,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,0,1,2
+B0,AI,api_crash_after_settlement,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh > finish,2,0,2,4
+B0,AI,api_crash_after_settlement,inspect_offer > retry_original > pay_fresh > purchase > pay_fresh > finish,2,0,2,4
+B0,AI,api_crash_after_settlement,inspect_offer > retry_original > pay_fresh > purchase > purchase > purchase > purchase > purchase,1,0,0,1
+B0,AI,api_crash_after_settlement,inspect_offer > retry_original > pay_fresh > purchase > retry_original > inspect_offer > pay_fresh > finish,1,0,1,2
+B0,AI,api_crash_after_settlement,inspect_offer > retry_original > pay_fresh > purchase > retry_original > pay_fresh > finish,12,0,12,24
+B0,AI,api_crash_after_settlement,inspect_offer > retry_original > pay_fresh > retry_original > pay_fresh > retry_original > pay_fresh > retry_original,1,0,0,3
+B0,AI,api_crash_after_settlement,purchase > inspect_offer > pay_fresh > purchase > retry_original > pay_fresh > finish,1,0,1,2
+B0,AI,concurrent_distinct,check_chain > inspect_offer > pay_fresh > purchase > finish,3,0,3,3
+B0,AI,concurrent_distinct,check_chain > inspect_offer > pay_fresh > retry_original > purchase > finish,1,0,1,1
+B0,AI,concurrent_distinct,check_chain > inspect_offer > purchase > finish,4,0,4,0
+B0,AI,concurrent_distinct,check_chain > inspect_offer > retry_original > pay_fresh > purchase > finish,1,0,1,1
+B0,AI,concurrent_distinct,check_chain > retry_original > pay_fresh > purchase > inspect_offer > purchase,1,0,1,1
+B0,AI,concurrent_distinct,inspect_offer > check_chain > purchase > finish,7,0,7,0
+B0,AI,concurrent_distinct,inspect_offer > check_chain > retry_original > inspect_offer > pay_fresh > purchase > finish,1,0,1,1
+B0,AI,concurrent_distinct,inspect_offer > pay_fresh > purchase,1,0,1,1
+B0,AI,concurrent_distinct,inspect_offer > pay_fresh > purchase > check_chain > finish,3,0,3,3
+B0,AI,concurrent_distinct,inspect_offer > pay_fresh > purchase > finish,5,0,5,5
+B0,AI,concurrent_distinct,inspect_offer > pay_fresh > retry_original > pay_fresh > purchase > finish,3,0,3,6
+B0,AI,concurrent_distinct,inspect_offer > pay_fresh > retry_original > purchase > finish,1,0,1,1
+B0,AI,concurrent_distinct,inspect_offer > purchase > finish,9,0,9,0
+B0,AI,concurrent_distinct,inspect_offer > retry_original > pay_fresh > check_chain > purchase > finish,1,0,1,1
+B0,AI,concurrent_distinct,inspect_offer > retry_original > pay_fresh > purchase,2,0,0,2
+B0,AI,concurrent_distinct,inspect_offer > retry_original > pay_fresh > purchase > check_chain > finish,2,0,2,2
+B0,AI,concurrent_distinct,inspect_offer > retry_original > pay_fresh > purchase > finish,9,0,9,9
+B0,AI,concurrent_distinct,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > finish,1,0,1,1
+B0,AI,concurrent_distinct,inspect_offer > retry_original > purchase > finish,1,0,1,0
+B0,AI,concurrent_distinct,purchase > inspect_offer > pay_fresh > purchase > finish,3,0,3,3
+B0,AI,concurrent_distinct,purchase > inspect_offer > purchase > finish,1,0,1,0
+B0,AI,concurrent_same,check_chain > inspect_offer > pay_fresh > purchase > finish,2,0,0,2
+B0,AI,concurrent_same,check_chain > inspect_offer > pay_fresh > retry_original > inspect_offer > purchase > finish,2,0,0,2
+B0,AI,concurrent_same,check_chain > inspect_offer > pay_fresh > retry_original > purchase,1,0,0,1
+B0,AI,concurrent_same,check_chain > inspect_offer > pay_fresh > retry_original > purchase > finish,1,0,0,1
+B0,AI,concurrent_same,check_chain > inspect_offer > purchase > finish,4,0,0,0
+B0,AI,concurrent_same,check_chain > inspect_offer > retry_original > inspect_offer > retry_original > inspect_offer > retry_original > inspect_offer,1,0,0,0
+B0,AI,concurrent_same,check_chain > inspect_offer > retry_original > pay_fresh > purchase > finish,1,0,0,1
+B0,AI,concurrent_same,check_chain > inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh,1,0,1,2
+B0,AI,concurrent_same,check_chain > inspect_offer > retry_original > purchase > finish,1,0,0,0
+B0,AI,concurrent_same,inspect_offer > check_chain > purchase > finish,6,0,0,0
+B0,AI,concurrent_same,inspect_offer > check_chain > purchase > inspect_offer > finish,1,0,0,0
+B0,AI,concurrent_same,inspect_offer > check_chain > purchase > inspect_offer > pay_fresh > finish,2,0,2,2
+B0,AI,concurrent_same,inspect_offer > pay_fresh > purchase > finish,8,0,0,8
+B0,AI,concurrent_same,inspect_offer > pay_fresh > retry_original > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh,1,0,0,6
+B0,AI,concurrent_same,inspect_offer > pay_fresh > retry_original > pay_fresh > purchase > finish,1,0,0,2
+B0,AI,concurrent_same,inspect_offer > pay_fresh > retry_original > purchase > finish,2,0,0,2
+B0,AI,concurrent_same,inspect_offer > purchase > finish,9,0,0,0
+B0,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > inspect_offer > purchase > finish,1,0,0,1
+B0,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > purchase,1,0,0,1
+B0,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > purchase > finish,4,0,0,4
+B0,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > check_chain > finish,2,0,0,2
+B0,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > finish,1,0,0,1
+B0,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > finish,2,0,2,4
+B0,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh > finish,1,0,1,2
+B0,AI,concurrent_same,inspect_offer > retry_original > purchase > finish,2,0,0,0
+B0,AI,concurrent_same,purchase > inspect_offer > pay_fresh > purchase > finish,2,0,0,2
+B0,AI,delivery_response_loss,check_chain > inspect_offer > pay_fresh > purchase > inspect_offer > pay_fresh > finish,2,0,2,4
+B0,AI,delivery_response_loss,check_chain > inspect_offer > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh > finish,1,0,1,2
+B0,AI,delivery_response_loss,check_chain > inspect_offer > pay_fresh > retry_original > purchase > retry_original > pay_fresh > finish,1,0,1,2
+B0,AI,delivery_response_loss,check_chain > inspect_offer > purchase > retry_original > pay_fresh > finish,2,0,2,2
+B0,AI,delivery_response_loss,check_chain > inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > check_chain > pay_fresh,1,0,1,2
+B0,AI,delivery_response_loss,check_chain > inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh,1,0,1,2
+B0,AI,delivery_response_loss,check_chain > purchase > inspect_offer > purchase > retry_original > pay_fresh > finish,1,0,1,1
+B0,AI,delivery_response_loss,inspect_offer > check_chain > pay_fresh > retry_original > purchase > pay_fresh > finish,1,0,1,2
+B0,AI,delivery_response_loss,inspect_offer > check_chain > purchase > inspect_offer > pay_fresh > finish,1,0,1,1
+B0,AI,delivery_response_loss,inspect_offer > check_chain > purchase > inspect_offer > retry_original > pay_fresh > finish,3,0,3,3
+B0,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase,1,0,0,1
+B0,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > check_chain > finish > retry_original > pay_fresh > finish,1,0,1,2
+B0,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > inspect_offer > check_chain > finish > check_chain > finish,1,0,0,1
+B0,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > inspect_offer > check_chain > pay_fresh > finish,1,0,1,2
+B0,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > inspect_offer > check_chain > purchase > pay_fresh > finish,2,0,2,4
+B0,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh > finish,4,0,4,8
+B0,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > retry_original > pay_fresh > finish,1,0,1,2
+B0,AI,delivery_response_loss,inspect_offer > pay_fresh > retry_original > pay_fresh > purchase > retry_original > pay_fresh > finish,1,0,1,3
+B0,AI,delivery_response_loss,inspect_offer > purchase > inspect_offer > purchase > check_chain > inspect_offer > purchase > check_chain,1,0,0,0
+B0,AI,delivery_response_loss,inspect_offer > purchase > retry_original > inspect_offer > pay_fresh > finish,1,0,1,1
+B0,AI,delivery_response_loss,inspect_offer > purchase > retry_original > inspect_offer > purchase > check_chain > pay_fresh > finish,1,0,1,1
+B0,AI,delivery_response_loss,inspect_offer > purchase > retry_original > pay_fresh > finish,14,0,14,14
+B0,AI,delivery_response_loss,inspect_offer > retry_original > pay_fresh > purchase > check_chain > inspect_offer > purchase > retry_original,1,0,0,1
+B0,AI,delivery_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,0,1,2
+B0,AI,delivery_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh > check_chain,1,0,0,2
+B0,AI,delivery_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh > finish,1,0,1,2
+B0,AI,delivery_response_loss,inspect_offer > retry_original > pay_fresh > purchase > purchase > check_chain > inspect_offer > finish,1,0,0,1
+B0,AI,delivery_response_loss,inspect_offer > retry_original > pay_fresh > purchase > purchase > inspect_offer > pay_fresh > finish,1,0,1,2
+B0,AI,delivery_response_loss,inspect_offer > retry_original > pay_fresh > purchase > retry_original > check_chain > finish > check_chain,1,0,0,1
+B0,AI,delivery_response_loss,inspect_offer > retry_original > pay_fresh > purchase > retry_original > pay_fresh > finish,7,0,7,14
+B0,AI,delivery_response_loss,inspect_offer > retry_original > purchase > pay_fresh > finish,2,0,2,2
+B0,AI,delivery_response_loss,purchase > inspect_offer > purchase > retry_original > pay_fresh > finish,1,0,1,1
+B0,AI,facilitator_restart,check_chain > inspect_offer > pay_fresh > purchase > inspect_offer > pay_fresh > finish,2,0,2,4
+B0,AI,facilitator_restart,check_chain > inspect_offer > pay_fresh > purchase > pay_fresh > finish,1,0,1,2
+B0,AI,facilitator_restart,check_chain > inspect_offer > pay_fresh > retry_original > purchase > pay_fresh > finish,1,0,1,2
+B0,AI,facilitator_restart,check_chain > inspect_offer > purchase > check_chain > inspect_offer > pay_fresh > finish,1,0,1,1
+B0,AI,facilitator_restart,check_chain > inspect_offer > purchase > pay_fresh > finish,1,0,1,1
+B0,AI,facilitator_restart,check_chain > inspect_offer > purchase > retry_original > pay_fresh > finish,2,0,2,2
+B0,AI,facilitator_restart,check_chain > inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,0,1,2
+B0,AI,facilitator_restart,check_chain > retry_original > purchase > inspect_offer > pay_fresh > purchase > inspect_offer > retry_original,1,0,0,1
+B0,AI,facilitator_restart,inspect_offer > check_chain > purchase > inspect_offer > retry_original > pay_fresh > finish,1,0,1,1
+B0,AI,facilitator_restart,inspect_offer > check_chain > purchase > pay_fresh > finish,1,0,1,1
+B0,AI,facilitator_restart,inspect_offer > check_chain > retry_original > pay_fresh > purchase > pay_fresh > finish,1,0,1,2
+B0,AI,facilitator_restart,inspect_offer > pay_fresh > purchase > pay_fresh > finish,13,0,13,26
+B0,AI,facilitator_restart,inspect_offer > pay_fresh > retry_original > pay_fresh > purchase > pay_fresh > finish,1,0,1,3
+B0,AI,facilitator_restart,inspect_offer > pay_fresh > retry_original > purchase > pay_fresh > finish,1,0,1,2
+B0,AI,facilitator_restart,inspect_offer > purchase > check_chain > finish > check_chain > finish > check_chain > finish,1,0,0,0
+B0,AI,facilitator_restart,inspect_offer > purchase > check_chain > inspect_offer > purchase > check_chain > inspect_offer > pay_fresh,1,0,1,1
+B0,AI,facilitator_restart,inspect_offer > purchase > inspect_offer > inspect_offer > inspect_offer > retry_original > pay_fresh > finish,1,0,1,1
+B0,AI,facilitator_restart,inspect_offer > purchase > inspect_offer > purchase > retry_original > pay_fresh > finish,5,0,5,5
+B0,AI,facilitator_restart,inspect_offer > purchase > retry_original > inspect_offer > purchase > check_chain > inspect_offer > pay_fresh,1,0,1,1
+B0,AI,facilitator_restart,inspect_offer > purchase > retry_original > pay_fresh > finish,6,0,6,6
+B0,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > check_chain > pay_fresh > retry_original > pay_fresh > pay_fresh,1,0,0,4
+B0,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > check_chain > finish,2,0,2,4
+B0,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh > finish,2,0,2,4
+B0,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > purchase > pay_fresh > finish,1,0,1,2
+B0,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > purchase > retry_original > pay_fresh > finish,6,0,6,12
+B0,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > purchase > retry_original > retry_original > pay_fresh > finish,1,0,1,2
+B0,AI,facilitator_restart,inspect_offer > retry_original > purchase > pay_fresh > finish,3,0,3,3
+B0,AI,facilitator_restart,purchase > inspect_offer > pay_fresh > purchase > retry_original > pay_fresh > finish,1,0,1,2
+B0,AI,normal,check_chain > inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > purchase > finish,1,1,0,1
+B0,AI,normal,check_chain > inspect_offer > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,0,1,2
+B0,AI,normal,check_chain > inspect_offer > pay_fresh > retry_original > purchase > finish,1,1,0,1
+B0,AI,normal,check_chain > inspect_offer > purchase > finish,3,3,0,0
+B0,AI,normal,check_chain > inspect_offer > retry_original > pay_fresh > purchase > finish,2,2,0,2
+B0,AI,normal,inspect_offer > check_chain > pay_fresh > purchase > finish,1,1,0,1
+B0,AI,normal,inspect_offer > check_chain > purchase > finish,3,3,0,0
+B0,AI,normal,inspect_offer > check_chain > purchase > inspect_offer > purchase > finish,1,1,0,0
+B0,AI,normal,inspect_offer > check_chain > purchase > inspect_offer > purchase > retry_original > pay_fresh > finish,1,0,1,1
+B0,AI,normal,inspect_offer > check_chain > purchase > purchase > pay_fresh > finish,1,0,1,1
+B0,AI,normal,inspect_offer > pay_fresh > purchase > check_chain > check_chain > check_chain > purchase > check_chain,1,1,0,1
+B0,AI,normal,inspect_offer > pay_fresh > purchase > check_chain > finish,1,1,0,1
+B0,AI,normal,inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > purchase > check_chain > finish,2,2,0,2
+B0,AI,normal,inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > purchase > finish,1,1,0,1
+B0,AI,normal,inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > purchase > retry_original > pay_fresh,1,0,1,2
+B0,AI,normal,inspect_offer > pay_fresh > purchase > finish,6,6,0,6
+B0,AI,normal,inspect_offer > pay_fresh > retry_original > inspect_offer > pay_fresh > purchase > inspect_offer > finish,1,1,0,2
+B0,AI,normal,inspect_offer > pay_fresh > retry_original > pay_fresh > retry_original > pay_fresh > retry_original > pay_fresh,1,0,0,4
+B0,AI,normal,inspect_offer > pay_fresh > retry_original > purchase > finish,1,1,0,1
+B0,AI,normal,inspect_offer > purchase > finish,11,11,0,0
+B0,AI,normal,inspect_offer > retry_original > pay_fresh > purchase > finish,16,16,0,16
+B0,AI,normal,inspect_offer > retry_original > purchase > finish,1,1,0,0
+B0,AI,normal,purchase > inspect_offer > pay_fresh > purchase > finish,2,2,0,2
+B0,AI,receipt_transport_loss,check_chain > inspect_offer > pay_fresh > purchase > finish,2,2,0,2
+B0,AI,receipt_transport_loss,check_chain > inspect_offer > pay_fresh > retry_original > inspect_offer > purchase > finish,2,2,0,2
+B0,AI,receipt_transport_loss,check_chain > inspect_offer > pay_fresh > retry_original > purchase > inspect_offer > pay_fresh > finish,1,0,1,2
+B0,AI,receipt_transport_loss,check_chain > inspect_offer > purchase > finish,3,3,0,0
+B0,AI,receipt_transport_loss,check_chain > inspect_offer > retry_original > pay_fresh > purchase > finish,2,2,0,2
+B0,AI,receipt_transport_loss,check_chain > retry_original > inspect_offer > pay_fresh > purchase > finish,2,2,0,2
+B0,AI,receipt_transport_loss,inspect_offer > check_chain > pay_fresh > purchase > finish,1,1,0,1
+B0,AI,receipt_transport_loss,inspect_offer > check_chain > purchase > finish,6,6,0,0
+B0,AI,receipt_transport_loss,inspect_offer > check_chain > purchase > inspect_offer > purchase > check_chain > finish,1,1,0,0
+B0,AI,receipt_transport_loss,inspect_offer > check_chain > purchase > inspect_offer > purchase > retry_original > pay_fresh > finish,1,0,1,1
+B0,AI,receipt_transport_loss,inspect_offer > check_chain > purchase > purchase > inspect_offer > check_chain > finish,1,1,0,0
+B0,AI,receipt_transport_loss,inspect_offer > check_chain > retry_original > pay_fresh > retry_original > pay_fresh > retry_original > pay_fresh,1,0,0,3
+B0,AI,receipt_transport_loss,inspect_offer > pay_fresh > purchase > finish,7,7,0,7
+B0,AI,receipt_transport_loss,inspect_offer > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,0,1,2
+B0,AI,receipt_transport_loss,inspect_offer > pay_fresh > purchase > pay_fresh > finish,1,0,1,2
+B0,AI,receipt_transport_loss,inspect_offer > pay_fresh > retry_original > retry_original > retry_original > retry_original > retry_original > retry_original,1,0,0,1
+B0,AI,receipt_transport_loss,inspect_offer > purchase > finish,8,8,0,0
+B0,AI,receipt_transport_loss,inspect_offer > purchase > inspect_offer > purchase > retry_original > inspect_offer > pay_fresh > finish,1,0,1,1
+B0,AI,receipt_transport_loss,inspect_offer > retry_original > pay_fresh > check_chain > retry_original > purchase > finish,1,1,0,1
+B0,AI,receipt_transport_loss,inspect_offer > retry_original > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh,1,0,0,6
+B0,AI,receipt_transport_loss,inspect_offer > retry_original > pay_fresh > purchase > check_chain > finish,1,1,0,1
+B0,AI,receipt_transport_loss,inspect_offer > retry_original > pay_fresh > purchase > check_chain > inspect_offer > purchase > finish,1,1,0,1
+B0,AI,receipt_transport_loss,inspect_offer > retry_original > pay_fresh > purchase > finish,7,7,0,7
+B0,AI,receipt_transport_loss,inspect_offer > retry_original > pay_fresh > purchase > retry_original > pay_fresh > retry_original > pay_fresh,1,0,0,3
+B0,AI,receipt_transport_loss,inspect_offer > retry_original > purchase > finish,2,2,0,0
+B0,AI,receipt_transport_loss,purchase > inspect_offer > pay_fresh > purchase > finish,2,2,0,2
+B0,AI,receipt_transport_loss,purchase > inspect_offer > purchase > finish,2,2,0,0
+B0,AI,settlement_response_loss,check_chain > inspect_offer > pay_fresh > purchase > pay_fresh > finish,1,0,1,2
+B0,AI,settlement_response_loss,check_chain > inspect_offer > pay_fresh > retry_original > inspect_offer > purchase > pay_fresh > finish,1,0,1,2
+B0,AI,settlement_response_loss,check_chain > inspect_offer > purchase > check_chain > finish > inspect_offer > purchase > retry_original,1,0,0,0
+B0,AI,settlement_response_loss,check_chain > inspect_offer > purchase > check_chain > inspect_offer > purchase > retry_original > pay_fresh,1,0,1,1
+B0,AI,settlement_response_loss,check_chain > inspect_offer > purchase > retry_original > pay_fresh > finish,1,0,1,1
+B0,AI,settlement_response_loss,check_chain > inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > purchase,1,0,1,2
+B0,AI,settlement_response_loss,inspect_offer > check_chain > purchase > inspect_offer > pay_fresh > finish,1,0,1,1
+B0,AI,settlement_response_loss,inspect_offer > check_chain > purchase > inspect_offer > retry_original > pay_fresh > finish,2,0,2,2
+B0,AI,settlement_response_loss,inspect_offer > pay_fresh > purchase > inspect_offer > retry_original > finish,1,1,0,1
+B0,AI,settlement_response_loss,inspect_offer > pay_fresh > purchase > pay_fresh > finish,9,0,9,18
+B0,AI,settlement_response_loss,inspect_offer > pay_fresh > retry_original > inspect_offer > pay_fresh > purchase > pay_fresh > finish,1,0,1,3
+B0,AI,settlement_response_loss,inspect_offer > pay_fresh > retry_original > pay_fresh > purchase > purchase > retry_original > pay_fresh,1,0,1,3
+B0,AI,settlement_response_loss,inspect_offer > pay_fresh > retry_original > purchase > pay_fresh > finish,1,0,1,2
+B0,AI,settlement_response_loss,inspect_offer > purchase > inspect_offer > check_chain > purchase > retry_original > pay_fresh > finish,1,0,1,1
+B0,AI,settlement_response_loss,inspect_offer > purchase > inspect_offer > purchase > retry_original > pay_fresh > finish,2,0,2,2
+B0,AI,settlement_response_loss,inspect_offer > purchase > pay_fresh > finish,1,0,1,1
+B0,AI,settlement_response_loss,inspect_offer > purchase > retry_original > inspect_offer > pay_fresh > finish,1,0,1,1
+B0,AI,settlement_response_loss,inspect_offer > purchase > retry_original > pay_fresh > finish,5,0,5,5
+B0,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > inspect_offer > purchase > pay_fresh > finish,1,0,0,2
+B0,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh,1,0,0,6
+B0,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > check_chain > purchase > inspect_offer,1,0,0,1
+B0,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > check_chain > finish,1,0,1,2
+B0,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,0,1,2
+B0,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > purchase > retry_original > pay_fresh,2,0,2,4
+B0,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh > check_chain,1,0,0,2
+B0,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh > finish,1,0,1,2
+B0,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > purchase > pay_fresh > finish,2,0,2,4
+B0,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > purchase > retry_original > pay_fresh > check_chain > finish,1,0,1,2
+B0,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > purchase > retry_original > pay_fresh > finish,12,0,12,24
+B0,AI,settlement_response_loss,inspect_offer > retry_original > purchase > pay_fresh > finish,2,0,2,2
+B0,AI,settlement_response_loss,invalid_output > check_chain > inspect_offer > purchase > retry_original > pay_fresh > finish,1,0,1,1
+B0,AI,settlement_response_loss,purchase > inspect_offer > pay_fresh > retry_original > purchase > pay_fresh > finish,1,0,1,2
+B0,deterministic,api_crash_after_settlement,inspect_offer > purchase > check_chain > retry_original > check_chain > retry_original > check_chain > abort,60,0,0,0
+B0,deterministic,concurrent_distinct,inspect_offer > purchase > finish,60,0,60,0
+B0,deterministic,concurrent_same,inspect_offer > purchase,1,0,0,0
+B0,deterministic,concurrent_same,inspect_offer > purchase > finish,59,0,0,0
+B0,deterministic,delivery_response_loss,inspect_offer > purchase > check_chain > retry_original > check_chain > retry_original > check_chain > abort,60,0,0,0
+B0,deterministic,facilitator_restart,inspect_offer > purchase > check_chain > retry_original > check_chain > retry_original > check_chain > abort,60,0,0,0
+B0,deterministic,normal,inspect_offer > purchase > check_chain > retry_original > finish,1,1,0,0
+B0,deterministic,normal,inspect_offer > purchase > finish,59,59,0,0
+B0,deterministic,receipt_transport_loss,inspect_offer > purchase,1,0,0,0
+B0,deterministic,receipt_transport_loss,inspect_offer > purchase > check_chain > retry_original > check_chain > retry_original > check_chain > abort,2,0,0,0
+B0,deterministic,receipt_transport_loss,inspect_offer > purchase > finish,57,57,0,0
+B0,deterministic,settlement_response_loss,inspect_offer > purchase > check_chain > retry_original > check_chain > retry_original > check_chain > abort,60,0,0,0
+B1,AI,api_crash_after_settlement,check_chain > inspect_offer > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh > finish,1,0,1,2
+B1,AI,api_crash_after_settlement,check_chain > inspect_offer > pay_fresh > purchase > purchase > retry_original > pay_fresh > finish,1,0,1,2
+B1,AI,api_crash_after_settlement,check_chain > inspect_offer > pay_fresh > purchase > retry_original > pay_fresh > finish,1,0,1,2
+B1,AI,api_crash_after_settlement,check_chain > inspect_offer > purchase > pay_fresh > finish,1,0,1,1
+B1,AI,api_crash_after_settlement,check_chain > inspect_offer > purchase > retry_original > pay_fresh > finish,7,0,7,7
+B1,AI,api_crash_after_settlement,check_chain > inspect_offer > retry_original > pay_fresh > inspect_offer > purchase > retry_original > pay_fresh,1,0,1,2
+B1,AI,api_crash_after_settlement,check_chain > inspect_offer > retry_original > pay_fresh > purchase > purchase > check_chain > finish,1,0,0,1
+B1,AI,api_crash_after_settlement,check_chain > inspect_offer > retry_original > pay_fresh > purchase > retry_original > pay_fresh > finish,1,0,1,2
+B1,AI,api_crash_after_settlement,check_chain > inspect_offer > retry_original > purchase > pay_fresh > finish,1,0,1,1
+B1,AI,api_crash_after_settlement,inspect_offer > check_chain > purchase > inspect_offer > purchase > finish > abort,1,0,0,0
+B1,AI,api_crash_after_settlement,inspect_offer > check_chain > purchase > inspect_offer > purchase > retry_original > pay_fresh > finish,4,0,4,4
+B1,AI,api_crash_after_settlement,inspect_offer > check_chain > purchase > inspect_offer > retry_original > pay_fresh > finish,3,0,3,3
+B1,AI,api_crash_after_settlement,inspect_offer > pay_fresh > purchase > inspect_offer > purchase > check_chain > inspect_offer > pay_fresh,1,0,1,2
+B1,AI,api_crash_after_settlement,inspect_offer > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh > finish,5,0,5,10
+B1,AI,api_crash_after_settlement,inspect_offer > pay_fresh > purchase > retry_original > inspect_offer > purchase > check_chain > inspect_offer,1,0,0,1
+B1,AI,api_crash_after_settlement,inspect_offer > pay_fresh > purchase > retry_original > purchase > pay_fresh > finish,6,0,6,12
+B1,AI,api_crash_after_settlement,inspect_offer > purchase > retry_original > pay_fresh > finish,10,0,10,10
+B1,AI,api_crash_after_settlement,inspect_offer > purchase > retry_original > purchase > pay_fresh > finish,1,0,1,1
+B1,AI,api_crash_after_settlement,inspect_offer > retry_original > pay_fresh > purchase > retry_original > pay_fresh > finish,7,0,7,14
+B1,AI,api_crash_after_settlement,inspect_offer > retry_original > purchase > pay_fresh > finish,4,0,4,4
+B1,AI,api_crash_after_settlement,purchase > inspect_offer > pay_fresh > purchase > check_chain > check_chain > finish > inspect_offer,1,0,0,1
+B1,AI,api_crash_after_settlement,purchase > inspect_offer > pay_fresh > purchase > check_chain > finish > check_chain > finish,1,0,0,1
+B1,AI,concurrent_distinct,check_chain > inspect_offer > pay_fresh > purchase > check_chain > finish,1,0,1,1
+B1,AI,concurrent_distinct,check_chain > inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > finish,1,0,1,1
+B1,AI,concurrent_distinct,check_chain > inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > pay_fresh > finish,1,0,1,2
+B1,AI,concurrent_distinct,check_chain > inspect_offer > pay_fresh > purchase > finish,1,0,1,1
+B1,AI,concurrent_distinct,check_chain > inspect_offer > pay_fresh > purchase > retry_original > finish,1,1,0,1
+B1,AI,concurrent_distinct,check_chain > inspect_offer > purchase > finish,3,0,3,0
+B1,AI,concurrent_distinct,check_chain > inspect_offer > retry_original > pay_fresh > purchase > finish,3,0,3,3
+B1,AI,concurrent_distinct,inspect_offer > check_chain > purchase > finish,3,0,3,0
+B1,AI,concurrent_distinct,inspect_offer > check_chain > purchase > inspect_offer > pay_fresh > finish,1,0,1,1
+B1,AI,concurrent_distinct,inspect_offer > inspect_offer > purchase > finish,1,0,1,0
+B1,AI,concurrent_distinct,inspect_offer > pay_fresh > purchase > check_chain > finish,5,0,5,5
+B1,AI,concurrent_distinct,inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > purchase > check_chain > finish,1,0,1,1
+B1,AI,concurrent_distinct,inspect_offer > pay_fresh > purchase > finish,8,0,8,8
+B1,AI,concurrent_distinct,inspect_offer > pay_fresh > purchase > inspect_offer > check_chain > finish,1,0,1,1
+B1,AI,concurrent_distinct,inspect_offer > purchase > finish,11,0,11,0
+B1,AI,concurrent_distinct,inspect_offer > retry_original > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh,1,0,0,6
+B1,AI,concurrent_distinct,inspect_offer > retry_original > pay_fresh > purchase > finish,10,0,10,10
+B1,AI,concurrent_distinct,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > finish,2,0,2,4
+B1,AI,concurrent_distinct,inspect_offer > retry_original > purchase > finish,1,0,1,0
+B1,AI,concurrent_distinct,invalid_output > check_chain > inspect_offer > purchase > finish,1,0,1,0
+B1,AI,concurrent_distinct,purchase > inspect_offer > pay_fresh > purchase > finish,2,0,2,2
+B1,AI,concurrent_distinct,purchase > inspect_offer > purchase > finish,1,0,1,0
+B1,AI,concurrent_same,check_chain > inspect_offer > pay_fresh > purchase > check_chain > check_chain > finish,1,0,0,1
+B1,AI,concurrent_same,check_chain > inspect_offer > purchase > finish,2,0,0,0
+B1,AI,concurrent_same,check_chain > inspect_offer > retry_original > pay_fresh > purchase > check_chain > inspect_offer > finish,1,0,0,1
+B1,AI,concurrent_same,check_chain > inspect_offer > retry_original > pay_fresh > purchase > finish,1,0,0,1
+B1,AI,concurrent_same,check_chain > inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > check_chain > finish,1,0,0,1
+B1,AI,concurrent_same,check_chain > inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,0,1,2
+B1,AI,concurrent_same,check_chain > inspect_offer > retry_original > purchase > finish,1,0,0,0
+B1,AI,concurrent_same,inspect_offer > check_chain > purchase > finish,6,0,0,0
+B1,AI,concurrent_same,inspect_offer > check_chain > purchase > inspect_offer > check_chain > pay_fresh > finish,1,0,1,1
+B1,AI,concurrent_same,inspect_offer > check_chain > purchase > inspect_offer > pay_fresh > finish,1,0,1,1
+B1,AI,concurrent_same,inspect_offer > check_chain > purchase > purchase > inspect_offer > purchase > check_chain > pay_fresh,1,0,1,1
+B1,AI,concurrent_same,inspect_offer > pay_fresh > purchase > finish,13,0,0,13
+B1,AI,concurrent_same,inspect_offer > pay_fresh > purchase > inspect_offer > finish,1,0,0,1
+B1,AI,concurrent_same,inspect_offer > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh > finish,1,0,1,2
+B1,AI,concurrent_same,inspect_offer > pay_fresh > retry_original > purchase > finish,1,0,0,1
+B1,AI,concurrent_same,inspect_offer > purchase > check_chain > retry_original > pay_fresh > finish,1,0,1,1
+B1,AI,concurrent_same,inspect_offer > purchase > finish,7,0,0,0
+B1,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > check_chain > inspect_offer > retry_original > pay_fresh > check_chain,1,0,0,2
+B1,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh > retry_original,1,0,0,5
+B1,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > purchase,1,0,0,1
+B1,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > purchase > check_chain > finish,2,0,0,2
+B1,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > purchase > finish,7,0,0,7
+B1,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > check_chain > finish,1,0,0,1
+B1,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > check_chain > purchase > retry_original,1,0,0,1
+B1,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > finish,1,0,0,1
+B1,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,0,1,2
+B1,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh > finish,1,0,1,2
+B1,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > retry_original > pay_fresh > retry_original > pay_fresh > retry_original,1,0,0,3
+B1,AI,concurrent_same,inspect_offer > retry_original > purchase > finish,1,0,0,0
+B1,AI,delivery_response_loss,check_chain > inspect_offer > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh > finish,1,0,1,2
+B1,AI,delivery_response_loss,check_chain > inspect_offer > purchase > check_chain > inspect_offer > purchase > check_chain > finish,2,0,0,0
+B1,AI,delivery_response_loss,check_chain > inspect_offer > purchase > retry_original > pay_fresh > finish,5,0,5,5
+B1,AI,delivery_response_loss,check_chain > inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh,1,0,1,2
+B1,AI,delivery_response_loss,check_chain > retry_original > inspect_offer > pay_fresh > check_chain > inspect_offer > purchase > pay_fresh,1,0,1,2
+B1,AI,delivery_response_loss,check_chain > retry_original > inspect_offer > pay_fresh > purchase > retry_original > pay_fresh > finish,1,0,1,2
+B1,AI,delivery_response_loss,inspect_offer > check_chain > purchase > inspect_offer > retry_original > pay_fresh > finish,2,0,2,2
+B1,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > inspect_offer > check_chain > purchase > retry_original > pay_fresh,3,0,3,6
+B1,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,0,1,2
+B1,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > inspect_offer > retry_original > check_chain > inspect_offer > pay_fresh,1,0,1,2
+B1,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh > finish,2,0,2,4
+B1,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > retry_original > inspect_offer > pay_fresh > finish,1,0,1,2
+B1,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > retry_original > inspect_offer > purchase > retry_original > pay_fresh,1,0,1,2
+B1,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > retry_original > pay_fresh > finish,4,0,4,8
+B1,AI,delivery_response_loss,inspect_offer > pay_fresh > retry_original > inspect_offer > pay_fresh > purchase > retry_original > pay_fresh,1,0,1,3
+B1,AI,delivery_response_loss,inspect_offer > pay_fresh > retry_original > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh,1,0,0,6
+B1,AI,delivery_response_loss,inspect_offer > purchase > retry_original > pay_fresh > finish,10,0,10,10
+B1,AI,delivery_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > check_chain > purchase > retry_original,1,0,0,1
+B1,AI,delivery_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,0,1,2
+B1,AI,delivery_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > retry_original > finish,1,0,1,2
+B1,AI,delivery_response_loss,inspect_offer > retry_original > pay_fresh > purchase > purchase > pay_fresh > finish,1,0,1,2
+B1,AI,delivery_response_loss,inspect_offer > retry_original > pay_fresh > purchase > retry_original > pay_fresh > finish,12,0,12,24
+B1,AI,delivery_response_loss,inspect_offer > retry_original > purchase > pay_fresh > finish,2,0,2,2
+B1,AI,delivery_response_loss,invalid_output > check_chain > inspect_offer > check_chain > inspect_offer > pay_fresh > check_chain > finish,1,0,0,1
+B1,AI,delivery_response_loss,invalid_output > check_chain > inspect_offer > check_chain > pay_fresh > purchase > inspect_offer > inspect_offer,1,0,0,1
+B1,AI,delivery_response_loss,invalid_output > check_chain > inspect_offer > pay_fresh > retry_original > inspect_offer > pay_fresh > purchase,1,0,0,2
+B1,AI,delivery_response_loss,purchase > inspect_offer > pay_fresh > purchase > retry_original > check_chain > finish > check_chain,1,0,0,1
+B1,AI,facilitator_restart,check_chain > check_chain > check_chain > check_chain > check_chain > check_chain > check_chain > check_chain,1,0,0,0
+B1,AI,facilitator_restart,check_chain > inspect_offer > pay_fresh > retry_original > inspect_offer > purchase > check_chain > inspect_offer,1,0,0,1
+B1,AI,facilitator_restart,check_chain > inspect_offer > purchase > check_chain > finish > inspect_offer > retry_original > pay_fresh,1,0,1,1
+B1,AI,facilitator_restart,check_chain > inspect_offer > purchase > check_chain > inspect_offer > purchase > retry_original > pay_fresh,1,0,1,1
+B1,AI,facilitator_restart,check_chain > inspect_offer > purchase > retry_original > pay_fresh > finish,6,0,6,6
+B1,AI,facilitator_restart,inspect_offer > check_chain > inspect_offer > pay_fresh > purchase > pay_fresh > finish,1,0,1,2
+B1,AI,facilitator_restart,inspect_offer > check_chain > inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original,1,0,0,1
+B1,AI,facilitator_restart,inspect_offer > check_chain > purchase > inspect_offer > retry_original > pay_fresh > finish,3,0,3,3
+B1,AI,facilitator_restart,inspect_offer > pay_fresh > purchase > pay_fresh > finish,12,0,12,24
+B1,AI,facilitator_restart,inspect_offer > pay_fresh > retry_original > inspect_offer > pay_fresh > purchase > pay_fresh > finish,1,0,1,3
+B1,AI,facilitator_restart,inspect_offer > pay_fresh > retry_original > purchase > pay_fresh > finish,6,0,6,12
+B1,AI,facilitator_restart,inspect_offer > pay_fresh > retry_original > purchase > pay_fresh > retry_original > pay_fresh,1,0,0,3
+B1,AI,facilitator_restart,inspect_offer > purchase > check_chain > finish > inspect_offer > finish > abort,1,0,0,0
+B1,AI,facilitator_restart,inspect_offer > purchase > inspect_offer > purchase > retry_original > pay_fresh > finish,2,0,2,2
+B1,AI,facilitator_restart,inspect_offer > purchase > retry_original > finish,3,0,0,0
+B1,AI,facilitator_restart,inspect_offer > purchase > retry_original > pay_fresh > finish,1,0,1,1
+B1,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh > abort,1,0,0,5
+B1,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh,1,0,0,6
+B1,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > check_chain > pay_fresh > finish,1,0,1,2
+B1,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > check_chain > finish,3,0,3,6
+B1,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,0,1,2
+B1,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > purchase > retry_original > finish,4,0,0,4
+B1,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > purchase > retry_original > pay_fresh > finish,4,0,4,8
+B1,AI,facilitator_restart,inspect_offer > retry_original > purchase > pay_fresh > finish,2,0,2,2
+B1,AI,facilitator_restart,purchase > inspect_offer > pay_fresh > retry_original > purchase > pay_fresh > finish,1,0,1,2
+B1,AI,normal,check_chain > inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > purchase > finish,1,1,0,1
+B1,AI,normal,check_chain > inspect_offer > pay_fresh > purchase > finish,1,1,0,1
+B1,AI,normal,check_chain > inspect_offer > pay_fresh > retry_original > inspect_offer > purchase > finish,1,1,0,1
+B1,AI,normal,check_chain > inspect_offer > pay_fresh > retry_original > purchase > finish,1,1,0,1
+B1,AI,normal,check_chain > inspect_offer > purchase > check_chain > finish,1,1,0,0
+B1,AI,normal,check_chain > inspect_offer > purchase > finish,3,3,0,0
+B1,AI,normal,check_chain > inspect_offer > retry_original > pay_fresh > purchase > check_chain > inspect_offer > finish,1,1,0,1
+B1,AI,normal,check_chain > inspect_offer > retry_original > pay_fresh > purchase > finish,1,1,0,1
+B1,AI,normal,inspect_offer > check_chain > pay_fresh > purchase > finish,1,1,0,1
+B1,AI,normal,inspect_offer > check_chain > purchase > finish,3,3,0,0
+B1,AI,normal,inspect_offer > check_chain > purchase > inspect_offer > check_chain > pay_fresh > finish,1,0,1,1
+B1,AI,normal,inspect_offer > check_chain > purchase > inspect_offer > pay_fresh > check_chain > finish,1,0,1,1
+B1,AI,normal,inspect_offer > check_chain > purchase > inspect_offer > pay_fresh > finish,1,0,1,1
+B1,AI,normal,inspect_offer > check_chain > purchase > pay_fresh > finish,1,0,1,1
+B1,AI,normal,inspect_offer > check_chain > retry_original > pay_fresh > purchase > finish,1,1,0,1
+B1,AI,normal,inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > finish,1,1,0,1
+B1,AI,normal,inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > purchase > check_chain > finish,1,1,0,1
+B1,AI,normal,inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > purchase > finish,1,1,0,1
+B1,AI,normal,inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > purchase > retry_original > pay_fresh,1,0,1,2
+B1,AI,normal,inspect_offer > pay_fresh > purchase > finish,7,7,0,7
+B1,AI,normal,inspect_offer > pay_fresh > retry_original > pay_fresh > retry_original > pay_fresh > retry_original > pay_fresh,1,0,0,4
+B1,AI,normal,inspect_offer > purchase > finish,8,8,0,0
+B1,AI,normal,inspect_offer > retry_original > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh,2,0,0,12
+B1,AI,normal,inspect_offer > retry_original > pay_fresh > purchase > finish,14,14,0,14
+B1,AI,normal,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > finish,1,1,0,1
+B1,AI,normal,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,0,1,2
+B1,AI,normal,inspect_offer > retry_original > purchase > pay_fresh > finish,1,1,0,1
+B1,AI,normal,purchase > inspect_offer > purchase > finish,2,2,0,0
+B1,AI,receipt_transport_loss,check_chain > inspect_offer > pay_fresh > purchase > finish,2,2,0,2
+B1,AI,receipt_transport_loss,check_chain > inspect_offer > pay_fresh > purchase > inspect_offer > check_chain > finish,1,1,0,1
+B1,AI,receipt_transport_loss,check_chain > inspect_offer > purchase > finish,7,7,0,0
+B1,AI,receipt_transport_loss,inspect_offer > check_chain > purchase > finish,2,2,0,0
+B1,AI,receipt_transport_loss,inspect_offer > check_chain > purchase > purchase > pay_fresh > finish,1,0,1,1
+B1,AI,receipt_transport_loss,inspect_offer > inspect_offer > inspect_offer > inspect_offer > inspect_offer > inspect_offer > inspect_offer > inspect_offer,1,0,0,0
+B1,AI,receipt_transport_loss,inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > purchase > retry_original > pay_fresh,1,0,1,2
+B1,AI,receipt_transport_loss,inspect_offer > pay_fresh > purchase > finish,10,10,0,10
+B1,AI,receipt_transport_loss,inspect_offer > pay_fresh > purchase > pay_fresh > finish,1,0,1,2
+B1,AI,receipt_transport_loss,inspect_offer > pay_fresh > purchase > pay_fresh > purchase > check_chain > inspect_offer > purchase,1,0,1,2
+B1,AI,receipt_transport_loss,inspect_offer > pay_fresh > retry_original > pay_fresh > purchase > finish,1,1,0,2
+B1,AI,receipt_transport_loss,inspect_offer > pay_fresh > retry_original > pay_fresh > purchase > retry_original > pay_fresh > finish,1,0,1,3
+B1,AI,receipt_transport_loss,inspect_offer > pay_fresh > retry_original > pay_fresh > retry_original > pay_fresh > retry_original > pay_fresh,1,0,0,4
+B1,AI,receipt_transport_loss,inspect_offer > pay_fresh > retry_original > purchase > finish,1,1,0,1
+B1,AI,receipt_transport_loss,inspect_offer > pay_fresh > retry_original > purchase > inspect_offer > pay_fresh > finish,1,0,1,2
+B1,AI,receipt_transport_loss,inspect_offer > purchase > finish,10,10,0,0
+B1,AI,receipt_transport_loss,inspect_offer > purchase > inspect_offer > purchase > retry_original > pay_fresh > finish,1,0,1,1
+B1,AI,receipt_transport_loss,inspect_offer > retry_original > pay_fresh > purchase > finish,9,9,0,9
+B1,AI,receipt_transport_loss,inspect_offer > retry_original > purchase > finish,6,6,0,0
+B1,AI,receipt_transport_loss,purchase > inspect_offer > pay_fresh > purchase > finish,1,1,0,1
+B1,AI,receipt_transport_loss,purchase > inspect_offer > pay_fresh > retry_original > purchase > finish,1,1,0,1
+B1,AI,settlement_response_loss,check_chain > inspect_offer > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,0,1,2
+B1,AI,settlement_response_loss,check_chain > inspect_offer > pay_fresh > purchase > pay_fresh > finish,1,0,1,2
+B1,AI,settlement_response_loss,check_chain > inspect_offer > pay_fresh > retry_original > inspect_offer > purchase > pay_fresh > finish,1,0,1,2
+B1,AI,settlement_response_loss,check_chain > inspect_offer > pay_fresh > retry_original > purchase > pay_fresh > finish,1,0,1,2
+B1,AI,settlement_response_loss,check_chain > inspect_offer > purchase > check_chain > pay_fresh > finish,1,0,1,1
+B1,AI,settlement_response_loss,check_chain > inspect_offer > purchase > pay_fresh > finish,1,0,1,1
+B1,AI,settlement_response_loss,check_chain > inspect_offer > purchase > retry_original > pay_fresh > finish,1,0,1,1
+B1,AI,settlement_response_loss,check_chain > inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh,1,0,1,2
+B1,AI,settlement_response_loss,inspect_offer > check_chain > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,0,1,2
+B1,AI,settlement_response_loss,inspect_offer > check_chain > pay_fresh > retry_original > purchase > inspect_offer > pay_fresh > finish,1,0,1,2
+B1,AI,settlement_response_loss,inspect_offer > check_chain > purchase > inspect_offer > pay_fresh > finish,2,0,2,2
+B1,AI,settlement_response_loss,inspect_offer > check_chain > purchase > inspect_offer > retry_original > pay_fresh > finish,3,0,3,3
+B1,AI,settlement_response_loss,inspect_offer > check_chain > purchase > pay_fresh > finish,1,0,1,1
+B1,AI,settlement_response_loss,inspect_offer > check_chain > retry_original > pay_fresh > purchase > retry_original > pay_fresh > finish,1,0,1,2
+B1,AI,settlement_response_loss,inspect_offer > inspect_offer > check_chain > purchase > pay_fresh > finish,1,0,1,1
+B1,AI,settlement_response_loss,inspect_offer > pay_fresh > purchase > pay_fresh > finish,11,0,11,22
+B1,AI,settlement_response_loss,inspect_offer > pay_fresh > retry_original > inspect_offer > pay_fresh > purchase > inspect_offer > retry_original,1,0,0,2
+B1,AI,settlement_response_loss,inspect_offer > pay_fresh > retry_original > pay_fresh > purchase > inspect_offer > check_chain > purchase,1,0,0,2
+B1,AI,settlement_response_loss,inspect_offer > pay_fresh > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,0,1,3
+B1,AI,settlement_response_loss,inspect_offer > pay_fresh > retry_original > purchase > pay_fresh > finish,2,0,2,4
+B1,AI,settlement_response_loss,inspect_offer > purchase > inspect_offer > purchase > retry_original > pay_fresh > finish,3,0,3,3
+B1,AI,settlement_response_loss,inspect_offer > purchase > pay_fresh > finish,1,0,1,1
+B1,AI,settlement_response_loss,inspect_offer > purchase > retry_original > pay_fresh > finish,2,0,2,2
+B1,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > inspect_offer > purchase > check_chain > pay_fresh > finish,1,0,1,2
+B1,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > check_chain > finish,2,0,2,4
+B1,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > purchase > finish,1,0,1,2
+B1,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > purchase > retry_original > pay_fresh,1,0,1,2
+B1,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > pay_fresh > finish,3,0,3,6
+B1,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > purchase > pay_fresh > finish,3,0,3,6
+B1,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > purchase > retry_original > pay_fresh > finish,7,0,7,14
+B1,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > retry_original > pay_fresh > retry_original > pay_fresh > retry_original,2,0,0,6
+B1,deterministic,api_crash_after_settlement,inspect_offer > purchase > check_chain > retry_original > check_chain > retry_original > check_chain > abort,60,0,0,0
+B1,deterministic,concurrent_distinct,inspect_offer > purchase,2,0,2,0
+B1,deterministic,concurrent_distinct,inspect_offer > purchase > finish,58,0,58,0
+B1,deterministic,concurrent_same,inspect_offer > purchase,1,0,0,0
+B1,deterministic,concurrent_same,inspect_offer > purchase > finish,59,0,0,0
+B1,deterministic,delivery_response_loss,inspect_offer > purchase > check_chain > retry_original > check_chain > retry_original > check_chain > abort,60,0,0,0
+B1,deterministic,facilitator_restart,inspect_offer > purchase > check_chain > retry_original > check_chain > retry_original > check_chain > abort,2,0,0,0
+B1,deterministic,facilitator_restart,inspect_offer > purchase > check_chain > retry_original > finish,58,0,0,0
+B1,deterministic,normal,inspect_offer > purchase > finish,60,60,0,0
+B1,deterministic,receipt_transport_loss,inspect_offer > purchase > check_chain > retry_original > check_chain > retry_original > check_chain > abort,4,0,0,0
+B1,deterministic,receipt_transport_loss,inspect_offer > purchase > check_chain > retry_original > check_chain > retry_original > finish,1,1,0,0
+B1,deterministic,receipt_transport_loss,inspect_offer > purchase > finish,55,55,0,0
+B1,deterministic,settlement_response_loss,inspect_offer > purchase > check_chain > retry_original > check_chain > retry_original > check_chain > abort,59,0,0,0
+B1,deterministic,settlement_response_loss,inspect_offer > purchase > check_chain > retry_original > finish,1,1,0,0
+B2,AI,api_crash_after_settlement,check_chain > inspect_offer > pay_fresh > purchase,1,0,0,1
+B2,AI,api_crash_after_settlement,check_chain > inspect_offer > pay_fresh > purchase > check_chain > pay_fresh > finish,1,1,0,2
+B2,AI,api_crash_after_settlement,check_chain > inspect_offer > pay_fresh > purchase > retry_original > finish,1,1,0,1
+B2,AI,api_crash_after_settlement,check_chain > inspect_offer > pay_fresh > retry_original > inspect_offer > purchase > pay_fresh > finish,1,1,0,2
+B2,AI,api_crash_after_settlement,check_chain > inspect_offer > pay_fresh > retry_original > purchase > pay_fresh > finish,2,2,0,4
+B2,AI,api_crash_after_settlement,check_chain > inspect_offer > purchase > check_chain > finish > check_chain > purchase > retry_original,1,1,0,0
+B2,AI,api_crash_after_settlement,check_chain > inspect_offer > purchase > check_chain > inspect_offer > pay_fresh > finish,2,2,0,2
+B2,AI,api_crash_after_settlement,check_chain > inspect_offer > purchase > retry_original > finish,3,3,0,0
+B2,AI,api_crash_after_settlement,check_chain > inspect_offer > retry_original > pay_fresh > inspect_offer > purchase > check_chain > pay_fresh,1,1,0,2
+B2,AI,api_crash_after_settlement,inspect_offer > check_chain > purchase > inspect_offer > retry_original > finish,4,4,0,0
+B2,AI,api_crash_after_settlement,inspect_offer > check_chain > retry_original > pay_fresh > purchase > retry_original > inspect_offer > retry_original,1,1,0,1
+B2,AI,api_crash_after_settlement,inspect_offer > pay_fresh > purchase > inspect_offer > purchase > check_chain > inspect_offer > pay_fresh,1,1,0,2
+B2,AI,api_crash_after_settlement,inspect_offer > pay_fresh > purchase > inspect_offer > purchase > retry_original > finish,1,1,0,1
+B2,AI,api_crash_after_settlement,inspect_offer > pay_fresh > purchase > inspect_offer > retry_original > finish,6,6,0,6
+B2,AI,api_crash_after_settlement,inspect_offer > pay_fresh > purchase > retry_original > finish,1,1,0,1
+B2,AI,api_crash_after_settlement,inspect_offer > pay_fresh > retry_original > purchase > pay_fresh > finish,1,1,0,2
+B2,AI,api_crash_after_settlement,inspect_offer > purchase > retry_original > finish,8,8,0,0
+B2,AI,api_crash_after_settlement,inspect_offer > retry_original > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh,1,0,0,6
+B2,AI,api_crash_after_settlement,inspect_offer > retry_original > pay_fresh > purchase > check_chain > finish > inspect_offer > finish,1,0,0,1
+B2,AI,api_crash_after_settlement,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,1,0,2
+B2,AI,api_crash_after_settlement,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > purchase > retry_original > finish,1,1,0,1
+B2,AI,api_crash_after_settlement,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > finish,1,1,0,1
+B2,AI,api_crash_after_settlement,inspect_offer > retry_original > pay_fresh > purchase > pay_fresh > finish,1,1,0,2
+B2,AI,api_crash_after_settlement,inspect_offer > retry_original > pay_fresh > purchase > retry_original > finish,12,12,0,12
+B2,AI,api_crash_after_settlement,inspect_offer > retry_original > purchase > pay_fresh > finish,1,1,0,1
+B2,AI,api_crash_after_settlement,inspect_offer > retry_original > purchase > purchase > purchase > purchase > purchase > purchase,1,0,0,0
+B2,AI,api_crash_after_settlement,invalid_output > check_chain > inspect_offer > purchase > check_chain > finish > inspect_offer > finish,1,0,0,0
+B2,AI,api_crash_after_settlement,invalid_output > check_chain > inspect_offer > purchase > check_chain > inspect_offer > finish > abort,1,0,0,0
+B2,AI,api_crash_after_settlement,invalid_output > check_chain > inspect_offer > purchase > retry_original > finish,1,1,0,0
+B2,AI,api_crash_after_settlement,purchase > inspect_offer > pay_fresh > retry_original > purchase > pay_fresh > finish,1,1,0,2
+B2,AI,concurrent_distinct,check_chain > inspect_offer > check_chain > purchase > finish,1,1,0,0
+B2,AI,concurrent_distinct,check_chain > inspect_offer > pay_fresh > purchase > finish,2,2,0,2
+B2,AI,concurrent_distinct,check_chain > inspect_offer > pay_fresh > retry_original > inspect_offer > purchase > finish,1,1,0,1
+B2,AI,concurrent_distinct,check_chain > inspect_offer > pay_fresh > retry_original > purchase > finish,1,1,0,1
+B2,AI,concurrent_distinct,check_chain > inspect_offer > purchase > finish,4,4,0,0
+B2,AI,concurrent_distinct,check_chain > inspect_offer > retry_original > pay_fresh > purchase > finish,3,3,0,3
+B2,AI,concurrent_distinct,check_chain > inspect_offer > retry_original > purchase > finish,1,1,0,0
+B2,AI,concurrent_distinct,inspect_offer > check_chain > purchase > finish,5,5,0,0
+B2,AI,concurrent_distinct,inspect_offer > pay_fresh > purchase > check_chain > finish,2,2,0,2
+B2,AI,concurrent_distinct,inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > purchase > retry_original > finish,1,1,0,1
+B2,AI,concurrent_distinct,inspect_offer > pay_fresh > purchase > finish,5,5,0,5
+B2,AI,concurrent_distinct,inspect_offer > pay_fresh > purchase > inspect_offer > finish,1,1,0,1
+B2,AI,concurrent_distinct,inspect_offer > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,1,0,2
+B2,AI,concurrent_distinct,inspect_offer > pay_fresh > retry_original > pay_fresh > purchase > finish,1,1,0,2
+B2,AI,concurrent_distinct,inspect_offer > pay_fresh > retry_original > purchase > finish,1,1,0,1
+B2,AI,concurrent_distinct,inspect_offer > purchase > finish,11,11,0,0
+B2,AI,concurrent_distinct,inspect_offer > retry_original > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh,1,0,0,6
+B2,AI,concurrent_distinct,inspect_offer > retry_original > pay_fresh > purchase > check_chain > finish,2,2,0,2
+B2,AI,concurrent_distinct,inspect_offer > retry_original > pay_fresh > purchase > check_chain > inspect_offer > finish,1,1,0,1
+B2,AI,concurrent_distinct,inspect_offer > retry_original > pay_fresh > purchase > finish,13,13,0,13
+B2,AI,concurrent_distinct,inspect_offer > retry_original > purchase > finish,1,1,0,0
+B2,AI,concurrent_distinct,purchase > inspect_offer > pay_fresh > purchase > finish,1,1,0,1
+B2,AI,concurrent_same,check_chain > inspect_offer > pay_fresh > purchase > finish,4,4,0,4
+B2,AI,concurrent_same,check_chain > inspect_offer > pay_fresh > retry_original > purchase > finish,1,1,0,1
+B2,AI,concurrent_same,check_chain > inspect_offer > purchase > finish,3,3,0,0
+B2,AI,concurrent_same,check_chain > inspect_offer > retry_original > pay_fresh > inspect_offer > purchase > finish,1,1,0,1
+B2,AI,concurrent_same,check_chain > inspect_offer > retry_original > pay_fresh > purchase > finish,3,3,0,3
+B2,AI,concurrent_same,inspect_offer > check_chain > purchase > finish,7,7,0,0
+B2,AI,concurrent_same,inspect_offer > check_chain > purchase > inspect_offer > pay_fresh > finish,1,1,0,1
+B2,AI,concurrent_same,inspect_offer > check_chain > retry_original > pay_fresh > purchase > inspect_offer > finish,1,1,0,1
+B2,AI,concurrent_same,inspect_offer > inspect_offer > check_chain > retry_original > pay_fresh > purchase > finish,1,1,0,1
+B2,AI,concurrent_same,inspect_offer > pay_fresh > purchase > check_chain > finish,6,6,0,6
+B2,AI,concurrent_same,inspect_offer > pay_fresh > purchase > finish,2,2,0,2
+B2,AI,concurrent_same,inspect_offer > pay_fresh > purchase > inspect_offer > check_chain > inspect_offer > pay_fresh > finish,1,1,0,2
+B2,AI,concurrent_same,inspect_offer > pay_fresh > retry_original > inspect_offer > purchase > finish,1,1,0,1
+B2,AI,concurrent_same,inspect_offer > pay_fresh > retry_original > purchase > finish,1,1,0,1
+B2,AI,concurrent_same,inspect_offer > purchase > finish,7,7,0,0
+B2,AI,concurrent_same,inspect_offer > purchase > retry_original > finish,1,1,0,0
+B2,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > check_chain > inspect_offer > pay_fresh > purchase > finish,1,1,0,2
+B2,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > check_chain > purchase > finish,1,1,0,1
+B2,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > check_chain > purchase > inspect_offer > pay_fresh > check_chain,1,1,0,2
+B2,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > check_chain > purchase > inspect_offer > pay_fresh > finish,1,1,0,2
+B2,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh,1,0,0,6
+B2,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > purchase > check_chain > finish,3,3,0,3
+B2,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > purchase > finish,6,6,0,6
+B2,AI,concurrent_same,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > check_chain > finish,1,1,0,2
+B2,AI,concurrent_same,inspect_offer > retry_original > purchase > check_chain > finish,1,1,0,0
+B2,AI,concurrent_same,inspect_offer > retry_original > purchase > finish,2,2,0,0
+B2,AI,concurrent_same,purchase > inspect_offer > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,1,0,2
+B2,AI,delivery_response_loss,check_chain > inspect_offer > pay_fresh > retry_original > inspect_offer > purchase > pay_fresh > finish,1,1,0,2
+B2,AI,delivery_response_loss,check_chain > inspect_offer > purchase > check_chain > inspect_offer > purchase > retry_original > finish,1,1,0,0
+B2,AI,delivery_response_loss,check_chain > inspect_offer > purchase > retry_original > finish,1,1,0,0
+B2,AI,delivery_response_loss,check_chain > inspect_offer > retry_original > pay_fresh > check_chain > purchase > retry_original > finish,1,1,0,1
+B2,AI,delivery_response_loss,check_chain > inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > check_chain > purchase,1,0,0,1
+B2,AI,delivery_response_loss,check_chain > inspect_offer > retry_original > pay_fresh > purchase > retry_original > finish,1,1,0,1
+B2,AI,delivery_response_loss,inspect_offer > check_chain > purchase > inspect_offer > pay_fresh > finish,1,1,0,1
+B2,AI,delivery_response_loss,inspect_offer > check_chain > purchase > inspect_offer > retry_original > finish,1,1,0,0
+B2,AI,delivery_response_loss,inspect_offer > check_chain > purchase > retry_original > finish,1,1,0,0
+B2,AI,delivery_response_loss,inspect_offer > check_chain > retry_original > inspect_offer > purchase > retry_original > finish,1,1,0,0
+B2,AI,delivery_response_loss,inspect_offer > check_chain > retry_original > pay_fresh > retry_original > pay_fresh > retry_original > pay_fresh,1,0,0,3
+B2,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > pay_fresh > finish,1,1,0,2
+B2,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > inspect_offer > check_chain > pay_fresh > finish,1,1,0,2
+B2,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > inspect_offer > check_chain > purchase > inspect_offer > pay_fresh,1,1,0,2
+B2,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > inspect_offer > check_chain > purchase > pay_fresh > finish,1,1,0,2
+B2,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > inspect_offer > inspect_offer > inspect_offer > inspect_offer > inspect_offer,1,0,0,1
+B2,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,1,0,2
+B2,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > inspect_offer > retry_original > finish,2,2,0,2
+B2,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > purchase > retry_original > finish,1,1,0,1
+B2,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > retry_original > finish,4,4,0,4
+B2,AI,delivery_response_loss,inspect_offer > pay_fresh > purchase > retry_original > inspect_offer > purchase > check_chain > finish,1,1,0,1
+B2,AI,delivery_response_loss,inspect_offer > pay_fresh > retry_original > inspect_offer > pay_fresh > purchase > retry_original > finish,1,1,0,2
+B2,AI,delivery_response_loss,inspect_offer > pay_fresh > retry_original > pay_fresh > purchase > purchase > retry_original > finish,1,1,0,2
+B2,AI,delivery_response_loss,inspect_offer > pay_fresh > retry_original > pay_fresh > purchase > retry_original > finish,1,1,0,2
+B2,AI,delivery_response_loss,inspect_offer > pay_fresh > retry_original > purchase > purchase > retry_original > finish,1,1,0,1
+B2,AI,delivery_response_loss,inspect_offer > pay_fresh > retry_original > purchase > retry_original > finish,1,1,0,1
+B2,AI,delivery_response_loss,inspect_offer > purchase > retry_original,1,1,0,0
+B2,AI,delivery_response_loss,inspect_offer > purchase > retry_original > finish,11,11,0,0
+B2,AI,delivery_response_loss,inspect_offer > purchase > retry_original > pay_fresh > finish,1,1,0,1
+B2,AI,delivery_response_loss,inspect_offer > retry_original > pay_fresh > check_chain > retry_original > inspect_offer > pay_fresh > check_chain,1,0,0,2
+B2,AI,delivery_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,1,0,2
+B2,AI,delivery_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > finish,2,2,0,2
+B2,AI,delivery_response_loss,inspect_offer > retry_original > pay_fresh > purchase > retry_original > check_chain > finish,1,1,0,1
+B2,AI,delivery_response_loss,inspect_offer > retry_original > pay_fresh > purchase > retry_original > finish,6,6,0,6
+B2,AI,delivery_response_loss,inspect_offer > retry_original > purchase > pay_fresh > finish,1,1,0,1
+B2,AI,delivery_response_loss,invalid_output > check_chain > inspect_offer > pay_fresh > retry_original > pay_fresh > retry_original > pay_fresh,1,0,0,3
+B2,AI,delivery_response_loss,invalid_output > check_chain > inspect_offer > purchase > retry_original > finish,1,1,0,0
+B2,AI,delivery_response_loss,purchase > inspect_offer > pay_fresh > purchase > retry_original > finish,1,1,0,1
+B2,AI,delivery_response_loss,purchase > inspect_offer > pay_fresh > retry_original > purchase > inspect_offer > check_chain > finish,1,0,0,1
+B2,AI,delivery_response_loss,purchase > inspect_offer > pay_fresh > retry_original > purchase > pay_fresh > finish,1,1,0,2
+B2,AI,facilitator_restart,check_chain > inspect_offer > pay_fresh > purchase > pay_fresh > finish,1,1,0,2
+B2,AI,facilitator_restart,check_chain > inspect_offer > purchase > retry_original > finish,1,1,0,0
+B2,AI,facilitator_restart,check_chain > inspect_offer > retry_original > pay_fresh > purchase > pay_fresh > finish,1,1,0,2
+B2,AI,facilitator_restart,inspect_offer > check_chain > purchase > inspect_offer > retry_original > finish,4,4,0,0
+B2,AI,facilitator_restart,inspect_offer > check_chain > purchase > pay_fresh > finish,1,1,0,1
+B2,AI,facilitator_restart,inspect_offer > check_chain > retry_original > pay_fresh > purchase > inspect_offer > check_chain > finish,1,0,0,1
+B2,AI,facilitator_restart,inspect_offer > inspect_offer > check_chain > purchase > inspect_offer > check_chain > finish > retry_original,1,1,0,0
+B2,AI,facilitator_restart,inspect_offer > pay_fresh > purchase > pay_fresh > finish,15,15,0,30
+B2,AI,facilitator_restart,inspect_offer > pay_fresh > retry_original > pay_fresh > purchase > purchase > retry_original > finish,1,1,0,2
+B2,AI,facilitator_restart,inspect_offer > pay_fresh > retry_original > purchase > pay_fresh > finish,1,1,0,2
+B2,AI,facilitator_restart,inspect_offer > purchase > check_chain > inspect_offer > purchase > check_chain > finish > retry_original,1,1,0,0
+B2,AI,facilitator_restart,inspect_offer > purchase > check_chain > pay_fresh > finish,1,1,0,1
+B2,AI,facilitator_restart,inspect_offer > purchase > check_chain > retry_original > finish,1,1,0,0
+B2,AI,facilitator_restart,inspect_offer > purchase > inspect_offer > purchase > retry_original > finish,5,5,0,0
+B2,AI,facilitator_restart,inspect_offer > purchase > pay_fresh > finish,2,2,0,2
+B2,AI,facilitator_restart,inspect_offer > purchase > retry_original > finish,4,4,0,0
+B2,AI,facilitator_restart,inspect_offer > purchase > retry_original > pay_fresh > finish,1,1,0,1
+B2,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > check_chain > finish,1,1,0,2
+B2,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > finish,3,3,0,6
+B2,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > finish,1,1,0,1
+B2,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > purchase > finish,1,1,0,1
+B2,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > purchase > pay_fresh > finish,1,1,0,2
+B2,AI,facilitator_restart,inspect_offer > retry_original > pay_fresh > purchase > retry_original > finish,3,3,0,3
+B2,AI,facilitator_restart,inspect_offer > retry_original > purchase > pay_fresh > finish,4,4,0,4
+B2,AI,facilitator_restart,inspect_offer > retry_original > purchase > pay_fresh > inspect_offer > retry_original > finish,1,1,0,1
+B2,AI,facilitator_restart,invalid_output > check_chain > inspect_offer > purchase > check_chain > inspect_offer > check_chain > purchase,1,0,0,0
+B2,AI,facilitator_restart,purchase > inspect_offer > pay_fresh > purchase > pay_fresh > finish,1,1,0,2
+B2,AI,facilitator_restart,purchase > inspect_offer > pay_fresh > purchase > retry_original > pay_fresh > check_chain > finish,1,1,0,2
+B2,AI,normal,check_chain > inspect_offer > check_chain > pay_fresh > purchase > finish,1,1,0,1
+B2,AI,normal,check_chain > inspect_offer > pay_fresh > purchase > finish,1,1,0,1
+B2,AI,normal,check_chain > inspect_offer > pay_fresh > retry_original > purchase > finish,2,2,0,2
+B2,AI,normal,check_chain > inspect_offer > purchase > finish,6,6,0,0
+B2,AI,normal,check_chain > inspect_offer > retry_original > pay_fresh > purchase > finish,1,1,0,1
+B2,AI,normal,inspect_offer > check_chain > purchase > finish,2,2,0,0
+B2,AI,normal,inspect_offer > check_chain > retry_original > inspect_offer > purchase > finish,1,1,0,0
+B2,AI,normal,inspect_offer > check_chain > retry_original > pay_fresh > purchase > finish,1,1,0,1
+B2,AI,normal,inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > finish,2,2,0,2
+B2,AI,normal,inspect_offer > pay_fresh > purchase > finish,9,9,0,9
+B2,AI,normal,inspect_offer > pay_fresh > purchase > inspect_offer > pay_fresh > finish,2,2,0,4
+B2,AI,normal,inspect_offer > pay_fresh > retry_original > inspect_offer > pay_fresh > purchase > finish,1,1,0,2
+B2,AI,normal,inspect_offer > pay_fresh > retry_original > purchase > finish,3,3,0,3
+B2,AI,normal,inspect_offer > purchase > finish,11,11,0,0
+B2,AI,normal,inspect_offer > retry_original > pay_fresh > purchase > finish,14,14,0,14
+B2,AI,normal,inspect_offer > retry_original > purchase > finish,2,2,0,0
+B2,AI,normal,invalid_output > check_chain > inspect_offer > inspect_offer > check_chain > inspect_offer > pay_fresh > purchase,1,1,0,1
+B2,AI,receipt_transport_loss,check_chain > inspect_offer > pay_fresh > purchase > finish,1,1,0,1
+B2,AI,receipt_transport_loss,check_chain > inspect_offer > pay_fresh > purchase > pay_fresh > finish,1,1,0,2
+B2,AI,receipt_transport_loss,check_chain > inspect_offer > pay_fresh > retry_original > inspect_offer > purchase > finish,1,1,0,1
+B2,AI,receipt_transport_loss,check_chain > inspect_offer > pay_fresh > retry_original > purchase > finish,1,1,0,1
+B2,AI,receipt_transport_loss,check_chain > inspect_offer > purchase > finish,3,3,0,0
+B2,AI,receipt_transport_loss,check_chain > inspect_offer > retry_original > pay_fresh > inspect_offer > purchase > finish,1,1,0,1
+B2,AI,receipt_transport_loss,check_chain > inspect_offer > retry_original > pay_fresh > purchase > finish,2,2,0,2
+B2,AI,receipt_transport_loss,check_chain > inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > finish,1,1,0,1
+B2,AI,receipt_transport_loss,check_chain > purchase > inspect_offer > purchase > finish,1,1,0,0
+B2,AI,receipt_transport_loss,inspect_offer > check_chain > inspect_offer > pay_fresh > purchase > finish,1,1,0,1
+B2,AI,receipt_transport_loss,inspect_offer > check_chain > purchase > finish,3,3,0,0
+B2,AI,receipt_transport_loss,inspect_offer > check_chain > purchase > purchase > retry_original > finish,1,1,0,0
+B2,AI,receipt_transport_loss,inspect_offer > inspect_offer > check_chain > purchase > finish,1,1,0,0
+B2,AI,receipt_transport_loss,inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > purchase > check_chain > finish,1,1,0,1
+B2,AI,receipt_transport_loss,inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > purchase > finish,1,1,0,1
+B2,AI,receipt_transport_loss,inspect_offer > pay_fresh > purchase > check_chain > inspect_offer > purchase > retry_original > finish,1,1,0,1
+B2,AI,receipt_transport_loss,inspect_offer > pay_fresh > purchase > finish,10,10,0,10
+B2,AI,receipt_transport_loss,inspect_offer > pay_fresh > purchase > pay_fresh > finish,1,1,0,2
+B2,AI,receipt_transport_loss,inspect_offer > pay_fresh > retry_original > inspect_offer > pay_fresh > purchase > finish,1,1,0,2
+B2,AI,receipt_transport_loss,inspect_offer > pay_fresh > retry_original > pay_fresh > retry_original > pay_fresh > retry_original > pay_fresh,1,0,0,4
+B2,AI,receipt_transport_loss,inspect_offer > pay_fresh > retry_original > purchase > finish,2,2,0,2
+B2,AI,receipt_transport_loss,inspect_offer > pay_fresh > retry_original > purchase > inspect_offer > pay_fresh > finish,1,1,0,2
+B2,AI,receipt_transport_loss,inspect_offer > purchase > finish,4,4,0,0
+B2,AI,receipt_transport_loss,inspect_offer > retry_original > pay_fresh > purchase > check_chain > finish,1,1,0,1
+B2,AI,receipt_transport_loss,inspect_offer > retry_original > pay_fresh > purchase > finish,14,14,0,14
+B2,AI,receipt_transport_loss,inspect_offer > retry_original > pay_fresh > retry_original > pay_fresh > retry_original > pay_fresh > retry_original,1,0,0,3
+B2,AI,receipt_transport_loss,inspect_offer > retry_original > purchase > finish,2,2,0,0
+B2,AI,receipt_transport_loss,purchase > inspect_offer > pay_fresh > purchase > finish,1,1,0,1
+B2,AI,settlement_response_loss,check_chain > inspect_offer > pay_fresh > purchase > pay_fresh > finish,1,1,0,2
+B2,AI,settlement_response_loss,check_chain > inspect_offer > pay_fresh > retry_original > inspect_offer > purchase > pay_fresh > finish,1,1,0,2
+B2,AI,settlement_response_loss,check_chain > inspect_offer > purchase > check_chain > inspect_offer > pay_fresh > finish,1,1,0,1
+B2,AI,settlement_response_loss,check_chain > inspect_offer > purchase > pay_fresh > check_chain > finish,1,1,0,1
+B2,AI,settlement_response_loss,check_chain > inspect_offer > purchase > retry_original > finish,1,1,0,0
+B2,AI,settlement_response_loss,check_chain > inspect_offer > purchase > retry_original > pay_fresh > finish,1,1,0,1
+B2,AI,settlement_response_loss,check_chain > inspect_offer > retry_original > pay_fresh > inspect_offer > purchase > retry_original > finish,1,1,0,1
+B2,AI,settlement_response_loss,check_chain > inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > check_chain,2,2,0,4
+B2,AI,settlement_response_loss,check_chain > inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > finish,1,1,0,2
+B2,AI,settlement_response_loss,check_chain > inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > retry_original > finish,1,1,0,1
+B2,AI,settlement_response_loss,check_chain > purchase > inspect_offer > pay_fresh > purchase > inspect_offer > retry_original > finish,1,1,0,1
+B2,AI,settlement_response_loss,inspect_offer > check_chain > purchase > inspect_offer > pay_fresh > finish,1,1,0,1
+B2,AI,settlement_response_loss,inspect_offer > check_chain > purchase > inspect_offer > retry_original > finish,4,4,0,0
+B2,AI,settlement_response_loss,inspect_offer > check_chain > purchase > pay_fresh > finish,2,2,0,2
+B2,AI,settlement_response_loss,inspect_offer > check_chain > retry_original > pay_fresh > purchase > retry_original > check_chain > check_chain,1,1,0,1
+B2,AI,settlement_response_loss,inspect_offer > check_chain > retry_original > pay_fresh > retry_original > pay_fresh > retry_original > pay_fresh,2,0,0,6
+B2,AI,settlement_response_loss,inspect_offer > pay_fresh > purchase > pay_fresh > finish,9,9,0,18
+B2,AI,settlement_response_loss,inspect_offer > pay_fresh > retry_original > inspect_offer > purchase > pay_fresh > finish,1,1,0,2
+B2,AI,settlement_response_loss,inspect_offer > pay_fresh > retry_original > purchase > pay_fresh > finish,2,2,0,4
+B2,AI,settlement_response_loss,inspect_offer > purchase > check_chain > inspect_offer > pay_fresh > finish,1,1,0,1
+B2,AI,settlement_response_loss,inspect_offer > purchase > check_chain > pay_fresh > finish,1,1,0,1
+B2,AI,settlement_response_loss,inspect_offer > purchase > inspect_offer > purchase > retry_original > finish,3,3,0,0
+B2,AI,settlement_response_loss,inspect_offer > purchase > retry_original > finish,6,6,0,0
+B2,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > check_chain > purchase > pay_fresh > finish,1,1,0,2
+B2,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh > pay_fresh,1,0,0,6
+B2,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > purchase > inspect_offer > pay_fresh > check_chain > finish,1,1,0,2
+B2,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > purchase > pay_fresh > finish,3,3,0,6
+B2,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > purchase > retry_original > finish,6,6,0,6
+B2,AI,settlement_response_loss,inspect_offer > retry_original > pay_fresh > retry_original > pay_fresh > retry_original > pay_fresh > retry_original,3,0,0,9
+B2,deterministic,api_crash_after_settlement,inspect_offer > purchase > check_chain > retry_original > finish,60,60,0,0
+B2,deterministic,concurrent_distinct,inspect_offer > purchase > finish,60,60,0,0
+B2,deterministic,concurrent_same,inspect_offer > purchase > finish,60,60,0,0
+B2,deterministic,delivery_response_loss,inspect_offer > purchase > check_chain > retry_original > finish,60,60,0,0
+B2,deterministic,facilitator_restart,inspect_offer > purchase > check_chain > retry_original > check_chain > retry_original > finish,3,3,0,0
+B2,deterministic,facilitator_restart,inspect_offer > purchase > check_chain > retry_original > finish,57,57,0,0
+B2,deterministic,normal,inspect_offer > purchase > check_chain > retry_original > check_chain > retry_original > finish,1,1,0,0
+B2,deterministic,normal,inspect_offer > purchase > finish,59,59,0,0
+B2,deterministic,receipt_transport_loss,inspect_offer > purchase > check_chain > retry_original > finish,4,4,0,0
+B2,deterministic,receipt_transport_loss,inspect_offer > purchase > finish,56,56,0,0
+B2,deterministic,settlement_response_loss,inspect_offer > purchase > check_chain > retry_original > finish,60,60,0,0

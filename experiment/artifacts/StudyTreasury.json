@@ -1,0 +1,179 @@
+{
+  "compiler": "0.8.39+commit.ce47f2c8.Emscripten.clang",
+  "sourceSha256": "78792bec1478cb277c78591cdc02e1a964a8e6b2099efc5ce6cd6fa5d5474089",
+  "input": {
+    "language": "Solidity",
+    "sources": {
+      "StudyTreasury.sol": {
+        "content": "// SPDX-License-Identifier: MIT\npragma solidity 0.8.39;\ninterface IERC20Study { function transfer(address to,uint256 amount) external returns(bool); }\n// A real testnet merchant owned by the study wallet. Funding recycling is not a purchase.\ncontract StudyTreasury {\n    address public immutable owner;\n    address public immutable usdc;\n    address public immutable weth;\n    event StudyFundsReturned(address indexed token,address indexed owner,uint256 amount);\n    constructor(address usdc_,address weth_) { owner=msg.sender;usdc=usdc_;weth=weth_; }\n    function sweep(address token,uint256 amount) external {\n        require(msg.sender==owner,\"owner only\");\n        require(token==usdc||token==weth,\"study tokens only\");\n        require(IERC20Study(token).transfer(owner,amount),\"transfer failed\");\n        emit StudyFundsReturned(token,owner,amount);\n    }\n}\n"
+      }
+    },
+    "settings": {
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      },
+      "evmVersion": "shanghai",
+      "outputSelection": {
+        "*": {
+          "*": [
+            "abi",
+            "evm.bytecode.object",
+            "evm.deployedBytecode.object",
+            "evm.deployedBytecode.immutableReferences"
+          ]
+        }
+      }
+    }
+  },
+  "contract": {
+    "abi": [
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "usdc_",
+            "type": "address"
+          },
+          {
+            "internalType": "address",
+            "name": "weth_",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "constructor"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "token",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "owner",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "amount",
+            "type": "uint256"
+          }
+        ],
+        "name": "StudyFundsReturned",
+        "type": "event"
+      },
+      {
+        "inputs": [],
+        "name": "owner",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "token",
+            "type": "address"
+          },
+          {
+            "internalType": "uint256",
+            "name": "amount",
+            "type": "uint256"
+          }
+        ],
+        "name": "sweep",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "usdc",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "weth",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      }
+    ],
+    "evm": {
+      "bytecode": {
+        "object": "60e060405234801561000f575f5ffd5b506040516104bd3803806104bd83398101604081905261002e91610064565b336080526001600160a01b0391821660a0521660c052610095565b80516001600160a01b038116811461005f575f5ffd5b919050565b5f5f60408385031215610075575f5ffd5b61007e83610049565b915061008c60208401610049565b90509250929050565b60805160a05160c0516103df6100de5f395f81816096015261019b01525f81816053015261016001525f818160d20152818160ff0152818161022601526102df01526103df5ff3fe608060405234801561000f575f5ffd5b506004361061004a575f3560e01c80633e413bee1461004e5780633fc8cef3146100915780636ea056a9146100b85780638da5cb5b146100cd575b5f5ffd5b6100757f000000000000000000000000000000000000000000000000000000000000000081565b6040516001600160a01b03909116815260200160405180910390f35b6100757f000000000000000000000000000000000000000000000000000000000000000081565b6100cb6100c636600461034e565b6100f4565b005b6100757f000000000000000000000000000000000000000000000000000000000000000081565b336001600160a01b037f0000000000000000000000000000000000000000000000000000000000000000161461015e5760405162461bcd60e51b815260206004820152600a6024820152696f776e6572206f6e6c7960b01b60448201526064015b60405180910390fd5b7f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316826001600160a01b031614806101cf57507f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316826001600160a01b0316145b61020f5760405162461bcd60e51b8152602060048201526011602482015270737475647920746f6b656e73206f6e6c7960781b6044820152606401610155565b60405163a9059cbb60e01b81526001600160a01b037f0000000000000000000000000000000000000000000000000000000000000000811660048301526024820183905283169063a9059cbb906044016020604051808303815f875af115801561027b573d5f5f3e3d5ffd5b505050506040513d601f19601f8201168201806040525081019061029f9190610383565b6102dd5760405162461bcd60e51b815260206004820152600f60248201526e1d1c985b9cd9995c8819985a5b1959608a1b6044820152606401610155565b7f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316826001600160a01b03167f73e8a418fa41a0fc4b93fc7f38362d299a7a2eebba98c7e29d2a98453b02e5c38360405161034291815260200190565b60405180910390a35050565b5f5f6040838503121561035f575f5ffd5b82356001600160a01b0381168114610375575f5ffd5b946020939093013593505050565b5f60208284031215610393575f5ffd5b815180151581146103a2575f5ffd5b939250505056fea2646970667358221220e52f029b66d73bb401131c85734c042c11f5b560c38e49cee0596de6efb1780464736f6c63430008270033"
+      },
+      "deployedBytecode": {
+        "immutableReferences": {
+          "13": [
+            {
+              "length": 32,
+              "start": 210
+            },
+            {
+              "length": 32,
+              "start": 255
+            },
+            {
+              "length": 32,
+              "start": 550
+            },
+            {
+              "length": 32,
+              "start": 735
+            }
+          ],
+          "15": [
+            {
+              "length": 32,
+              "start": 83
+            },
+            {
+              "length": 32,
+              "start": 352
+            }
+          ],
+          "17": [
+            {
+              "length": 32,
+              "start": 150
+            },
+            {
+              "length": 32,
+              "start": 411
+            }
+          ]
+        },
+        "object": "608060405234801561000f575f5ffd5b506004361061004a575f3560e01c80633e413bee1461004e5780633fc8cef3146100915780636ea056a9146100b85780638da5cb5b146100cd575b5f5ffd5b6100757f000000000000000000000000000000000000000000000000000000000000000081565b6040516001600160a01b03909116815260200160405180910390f35b6100757f000000000000000000000000000000000000000000000000000000000000000081565b6100cb6100c636600461034e565b6100f4565b005b6100757f000000000000000000000000000000000000000000000000000000000000000081565b336001600160a01b037f0000000000000000000000000000000000000000000000000000000000000000161461015e5760405162461bcd60e51b815260206004820152600a6024820152696f776e6572206f6e6c7960b01b60448201526064015b60405180910390fd5b7f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316826001600160a01b031614806101cf57507f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316826001600160a01b0316145b61020f5760405162461bcd60e51b8152602060048201526011602482015270737475647920746f6b656e73206f6e6c7960781b6044820152606401610155565b60405163a9059cbb60e01b81526001600160a01b037f0000000000000000000000000000000000000000000000000000000000000000811660048301526024820183905283169063a9059cbb906044016020604051808303815f875af115801561027b573d5f5f3e3d5ffd5b505050506040513d601f19601f8201168201806040525081019061029f9190610383565b6102dd5760405162461bcd60e51b815260206004820152600f60248201526e1d1c985b9cd9995c8819985a5b1959608a1b6044820152606401610155565b7f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316826001600160a01b03167f73e8a418fa41a0fc4b93fc7f38362d299a7a2eebba98c7e29d2a98453b02e5c38360405161034291815260200190565b60405180910390a35050565b5f5f6040838503121561035f575f5ffd5b82356001600160a01b0381168114610375575f5ffd5b946020939093013593505050565b5f60208284031215610393575f5ffd5b815180151581146103a2575f5ffd5b939250505056fea2646970667358221220e52f029b66d73bb401131c85734c042c11f5b560c38e49cee0596de6efb1780464736f6c63430008270033"
+      }
+    }
+  }
+}

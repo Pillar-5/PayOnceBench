@@ -1,0 +1,7 @@
+{
+  "chainId": 11155111,
+  "merchant": "0xe8aCbFbc85EA546123a5726cdBa0149A1dB32aDD",
+  "predictedDeploymentNonce": 875,
+  "creationDataSha256": "8b827306ce5a2eaa49d0a86744b8fe11d60ed65a3f8ed41c1a69a977f2430958",
+  "purpose": "Study-only merchant with owner-only return of canonical test USDC/WETH to the same study wallet"
+}

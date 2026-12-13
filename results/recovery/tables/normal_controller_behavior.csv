@@ -1,0 +1,7 @@
+configuration,controller,n,correct_n,no_settlement_n,duplicate_debit_n,fresh_actions_after_valid,episodes_fresh_after_valid
+B0,AI,60,55,1,4,4,4
+B0,deterministic,60,60,0,0,0,0
+B1,AI,60,51,3,6,6,6
+B1,deterministic,60,60,0,0,0,0
+B2,AI,60,60,0,0,1,1
+B2,deterministic,60,60,0,0,0,0

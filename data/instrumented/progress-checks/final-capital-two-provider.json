@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "observedUtc": "2026-12-13T00:11:14.283Z",
+  "readOnly": true,
+  "observations": [
+    {
+      "provider": "https://rpc.sepolia.ethpandaops.io",
+      "blockHash": "0xfe7c55eef4b9977b2618b532e7336bcc5474fc6739d15b0949b2988d77ed1dd6",
+      "blockNumber": "0xbc11c2",
+      "nativeBalanceWei": "12178231614628350977",
+      "assets": {
+        "USDC": {
+          "wallet": "239995000",
+          "treasury": "0"
+        },
+        "WETH": {
+          "wallet": "19999000000000",
+          "treasury": "0"
+        }
+      },
+      "wethPermit2Allowance": "0"
+    },
+    {
+      "provider": "https://sepolia.gateway.tenderly.co",
+      "blockHash": "0xfe7c55eef4b9977b2618b532e7336bcc5474fc6739d15b0949b2988d77ed1dd6",
+      "blockNumber": "0xbc11c2",
+      "nativeBalanceWei": "12178231614628350977",
+      "assets": {
+        "USDC": {
+          "wallet": "239995000",
+          "treasury": "0"
+        },
+        "WETH": {
+          "wallet": "19999000000000",
+          "treasury": "0"
+        }
+      },
+      "wethPermit2Allowance": "0"
+    }
+  ]
+}

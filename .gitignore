@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.env
+.env.*
+secrets/
+reproduced/
+data/*/receipt-proofs/
+*.tmp
+.mplconfig/
+.mplcache/
+downloads/
+Qwen3-4B-Q4_K_M.gguf
+data/recovery/ledger-evidence.json
+data/recovery/finality.json

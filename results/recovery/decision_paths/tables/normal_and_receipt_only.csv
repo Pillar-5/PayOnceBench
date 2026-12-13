@@ -1,0 +1,13 @@
+configuration,controller,endpoint,observed_fraction,observed_n_in_two_conditions
+B0,deterministic,correct,0.975,120
+B0,deterministic,buyerSuccess,0.975,120
+B0,AI,correct,0.8833333333333333,120
+B0,AI,buyerSuccess,0.8833333333333333,120
+B1,deterministic,correct,0.9666666666666667,120
+B1,deterministic,buyerSuccess,0.9666666666666667,120
+B1,AI,correct,0.85,120
+B1,AI,buyerSuccess,0.85,120
+B2,deterministic,correct,1.0,120
+B2,deterministic,buyerSuccess,1.0,120
+B2,AI,correct,0.9833333333333334,120
+B2,AI,buyerSuccess,0.9833333333333334,120

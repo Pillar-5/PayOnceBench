@@ -1,0 +1,42 @@
+{
+  "observedUtc": "2026-12-12T23:29:57.004Z",
+  "startBlock": {
+    "number": "0xbbeea8",
+    "hash": "0x115e8a9e370b6bb088d41e8b67614dfcb1d6dfe002e8826c2a1fa921ec4312c3",
+    "baseFeePerGas": "0x16e"
+  },
+  "endBlock": {
+    "number": "0xbc11c2",
+    "hash": "0xfe7c55eef4b9977b2618b532e7336bcc5474fc6739d15b0949b2988d77ed1dd6"
+  },
+  "allLedgerGasFeeWei": "19675520750149",
+  "nativeExpectedWei": "12178231614628350977",
+  "nativeObservedWei": "12178231614628350977",
+  "nativeResidualWei": "0",
+  "assets": {
+    "USDC": {
+      "initialBaseUnits": "239995000",
+      "allPublicTransferDelta": "0",
+      "expectedWalletBaseUnits": "239995000",
+      "observedWalletBaseUnits": "239995000",
+      "merchantBaseUnits": "0",
+      "matches": true,
+      "externalTransfers": []
+    },
+    "WETH": {
+      "initialBaseUnits": "19999000000000",
+      "allPublicTransferDelta": "0",
+      "expectedWalletBaseUnits": "19999000000000",
+      "observedWalletBaseUnits": "19999000000000",
+      "merchantBaseUnits": "0",
+      "matches": true,
+      "externalTransfers": []
+    }
+  },
+  "allMatched": true,
+  "notes": [
+    "Token reconstruction includes all public wallet Transfer logs, including separately listed faucet/external funding.",
+    "Nonzero unexplained native residual requires investigation before a final claim.",
+    "Gross recycled payments are not net expenditure."
+  ]
+}

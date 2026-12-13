@@ -1,0 +1,205 @@
+{
+  "Trials": {
+    "columns": [
+      "id",
+      "cohort",
+      "blockIndex",
+      "rep",
+      "assetId",
+      "price",
+      "configuration",
+      "controller",
+      "condition",
+      "concurrency",
+      "maxAuthorizations",
+      "maxBroadcasts",
+      "height",
+      "utc",
+      "interrupted",
+      "modelSteps",
+      "latencyMs",
+      "settlementDrainMs",
+      "collectorSourceSha256",
+      "primaryRpcProviderRegime",
+      "paymentEpisodeFeeCapWei",
+      "payments",
+      "revertedTransactions",
+      "pendingTransactions",
+      "serviceExecutions",
+      "validResponses",
+      "correct",
+      "duplicateCharge",
+      "paidNoValidResponse",
+      "unpaidExecution",
+      "unpaidDelivery",
+      "faultReached",
+      "gasUsed",
+      "gasCostWei",
+      "matched_set_id"
+    ],
+    "rows": 3156
+  },
+  "Transactions": {
+    "columns": [
+      "hash",
+      "purchase",
+      "kind",
+      "nonce",
+      "status",
+      "blockNumber",
+      "blockHash",
+      "target",
+      "valueWei",
+      "gasUsed",
+      "gasLimitUnits",
+      "maxFeePerGasWei",
+      "maxPriorityFeePerGasWei",
+      "gasPriceWei",
+      "gasCostWei"
+    ],
+    "rows": 10257
+  },
+  "Receipt Logs": {
+    "columns": [
+      "transactionHash",
+      "address",
+      "blockNumber",
+      "blockHash",
+      "transactionIndex",
+      "logIndex",
+      "blockTimestamp",
+      "removed",
+      "topic0",
+      "topic1",
+      "topic2",
+      "topic3",
+      "data"
+    ],
+    "rows": 18574
+  },
+  "Service Events": {
+    "columns": [
+      "utc",
+      "purchaseId",
+      "event",
+      "resultSha256",
+      "computeMs",
+      "profileBlockHash",
+      "sourceSha256"
+    ],
+    "rows": 9534
+  },
+  "Fault Events": {
+    "columns": [
+      "utc",
+      "purchaseId",
+      "event",
+      "requests",
+      "distinctAuthorizations"
+    ],
+    "rows": 3094
+  },
+  "Client Events": {
+    "columns": [
+      "utc",
+      "purchaseId",
+      "event",
+      "requestId",
+      "httpStatus",
+      "elapsedMs",
+      "error"
+    ],
+    "rows": 24718
+  },
+  "Controller Actions": {
+    "columns": [
+      "utc",
+      "purchaseId",
+      "step",
+      "controller",
+      "tool",
+      "authorizations",
+      "validResultReceived",
+      "httpStatus"
+    ],
+    "rows": 16315
+  },
+  "Inference Metrics": {
+    "columns": [
+      "utc",
+      "completedUtc",
+      "purchaseId",
+      "requestId",
+      "step",
+      "elapsedSeconds",
+      "model",
+      "error",
+      "done",
+      "done_reason",
+      "eval_count",
+      "prompt_eval_count",
+      "prompt_eval_cached_count",
+      "eval_duration",
+      "prompt_eval_duration",
+      "load_duration",
+      "total_duration"
+    ],
+    "rows": 8789
+  },
+  "Inference Requests": {
+    "columns": [
+      "utc",
+      "requestId",
+      "model",
+      "seed",
+      "response_record_n",
+      "purchaseId",
+      "step"
+    ],
+    "rows": 8791
+  },
+  "Controller Pairs": {
+    "columns": [
+      "matched_set_id",
+      "configuration",
+      "deterministic_n",
+      "ai_n",
+      "deterministic_id",
+      "ai_id",
+      "resolved_uninterrupted_pair"
+    ],
+    "rows": 1928
+  },
+  "Configuration Sets": {
+    "columns": [
+      "matched_set_id",
+      "controller",
+      "B0_n",
+      "B1_n",
+      "B2_n",
+      "B0_id",
+      "B1_id",
+      "B2_id",
+      "resolved_uninterrupted_triplet"
+    ],
+    "rows": 1397
+  },
+  "Strata": {
+    "columns": [
+      "cohort",
+      "assetId",
+      "price",
+      "condition",
+      "concurrency",
+      "configuration",
+      "controller",
+      "collectorSourceSha256",
+      "primaryRpcProviderRegime",
+      "paymentEpisodeFeeCapWei",
+      "record_n",
+      "interrupted_n",
+      "pending_n"
+    ],
+    "rows": 1346
+  }
+}

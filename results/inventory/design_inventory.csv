@@ -1,0 +1,8 @@
+design,assigned_episodes
+integration_controls,104
+recovery_matrix,2880
+fanout_stress,180
+paid_counter,200
+durable_baseline,320
+runtime_stopping,480
+component,160

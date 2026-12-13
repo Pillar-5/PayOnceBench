@@ -1,0 +1,14 @@
+configuration,controller,duplicateOrigin,n,excess_initial_debits,excess_fresh_debits,excess_unknown_debits
+B0,AI,controller_fresh,233,0,233,0
+B0,AI,initial_workload,58,171,0,0
+B0,AI,none,189,0,0,0
+B0,deterministic,initial_workload,60,180,0,0
+B0,deterministic,none,420,0,0,0
+B1,AI,controller_fresh,229,0,229,0
+B1,AI,initial_workload,55,163,0,0
+B1,AI,mixed,4,12,4,0
+B1,AI,none,192,0,0,0
+B1,deterministic,initial_workload,60,176,0,0
+B1,deterministic,none,420,0,0,0
+B2,AI,none,480,0,0,0
+B2,deterministic,none,480,0,0,0

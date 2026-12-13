@@ -1,0 +1,8 @@
+{
+  "actualComponentExecutions": true,
+  "onchainPayments": false,
+  "episodes": 160,
+  "allVerified": true,
+  "completedUtc": "2026-12-11T14:57:43.235Z",
+  "node": "v24.14.1"
+}

@@ -1,0 +1,7 @@
+configuration,controller,assigned_n,first_valid_delivery_observed_n,controller_end_observed_n,full_episode_start_wall_clock_recorded,finality_time_is_episode_latency,post_offer_delivery_n,post_offer_delivery_mean,post_offer_delivery_min,post_offer_delivery_q25,post_offer_delivery_median,post_offer_delivery_q75,post_offer_delivery_p90,post_offer_delivery_p95,post_offer_delivery_max
+B0,AI,480,451,471,False,False,451,67.73774944567627,16.792,41.314,60.847,88.9405,116.389,136.91649999999998,196.788
+B0,deterministic,480,237,478,False,False,237,13.720080168776372,3.083,5.697,13.933,16.134,26.651,33.05879999999999,49.423
+B1,AI,480,446,478,False,False,446,67.3235201793722,16.033,41.91875,59.269,88.186,117.44,130.72075,210.137
+B1,deterministic,480,294,477,False,False,294,14.726380952380952,3.2,5.986,13.531,16.835749999999997,27.432599999999997,36.98454999999998,62.726
+B2,AI,480,456,478,False,False,456,58.14582894736842,17.913,39.5415,50.755,72.479,96.233,112.92375,204.496
+B2,deterministic,480,480,480,False,False,480,15.362947916666666,3.18,7.068,14.1165,17.39675,30.4401,37.39834999999999,64.389

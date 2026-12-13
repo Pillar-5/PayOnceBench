@@ -1,0 +1,16 @@
+{
+  "all_finalized": true,
+  "assigned_episodes": 3156,
+  "finality_checkedUtc": "2026-12-06T07:50:33.683Z",
+  "finalizedBlock": {
+    "hash": "0xcc26c8d2fb3e5ad1e5db8a6e59e3924404797d28de80336935c61169113675c4",
+    "number": "0xbb646d"
+  },
+  "main_episodes": 2880,
+  "payment_observations_checked": 7152,
+  "same_authorization_successful_replay": 0,
+  "scope": "Rechecks source bytes, profile bodies, transfer logs, classifications, allocations and origin linkage. Receipt-trie and ECDSA verification are provided separately.",
+  "sourceHashesVerified": true,
+  "status": "PASS",
+  "wrong_term_payment_observations": 0
+}

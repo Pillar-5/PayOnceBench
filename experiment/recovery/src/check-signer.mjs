@@ -1,0 +1,2 @@
+import {Wallet} from 'ethers';import {WALLET} from './common.mjs';
+try{let raw='';for await(const chunk of process.stdin)raw+=chunk;const secret=JSON.parse(raw);raw='';const signer=new Wallet(secret.key.startsWith('0x')?secret.key:'0x'+secret.key);console.log(JSON.stringify({wallet:signer.address,matchesStudyWallet:signer.address.toLowerCase()===WALLET.toLowerCase(),operation:'derive public address only; no signing or broadcast'}));}catch(e){console.log(JSON.stringify({error:e.code||e.name}));process.exitCode=1;}

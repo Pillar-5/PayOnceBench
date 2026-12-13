@@ -1,0 +1,5 @@
+// Real native child-process lifecycle checks, not blockchain or fault-outcome evidence.
+import fs from 'node:fs';import assert from 'node:assert/strict';import {spawn} from 'node:child_process';import {once} from 'node:events';import {terminateChild} from './process-control.mjs';
+const first=spawn(process.execPath,['-e','setInterval(()=>{},1000)'],{stdio:'ignore',windowsHide:true});await once(first,'spawn');const firstExit=once(first,'exit');first.kill('SIGKILL');await firstExit;await terminateChild(first);
+const second=spawn(process.execPath,['-e','setInterval(()=>{},1000)'],{stdio:'ignore',windowsHide:true});await once(second,'spawn');await terminateChild(second);assert(second.exitCode!==null||second.signalCode!==null);await terminateChild(second);
+const result={checkedUtc:new Date().toISOString(),scope:'actual disposable native process lifecycle only; no model, settlement or benchmark outcome simulated',terminatedAlreadyExitedChildReturned:true,terminatedLiveChildExited:true,repeatedTerminationReturned:true};fs.writeFileSync('evidence/process-control-checks.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result));

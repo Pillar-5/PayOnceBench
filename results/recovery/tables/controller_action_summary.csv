@@ -1,0 +1,7 @@
+configuration,controller,n,fresh_actions,fresh_actions_after_valid,generated_authorizations,fresh_successful_debits,rejected_actions
+B0,AI,480,573,12,889,235,637
+B0,deterministic,480,0,0,660,0,0
+B1,AI,480,588,21,878,235,625
+B1,deterministic,480,0,0,660,0,1
+B2,AI,480,453,10,744,0,643
+B2,deterministic,480,0,0,660,0,0

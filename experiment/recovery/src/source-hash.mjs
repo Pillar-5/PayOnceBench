@@ -1,0 +1,3 @@
+import fs from 'node:fs';import {sha} from './common.mjs';
+export function sourceFiles(){const files=[];for(const folder of ['src','scripts','analysis','protocols','postanalysis','contracts','artifacts']){if(!fs.existsSync(folder))continue;for(const item of fs.readdirSync(folder).sort())if(/\.(mjs|py|ps1|md|sol|json)$/.test(item))files.push(folder+'/'+item);}for(const file of ['network-config.json','package-lock.json'])if(fs.existsSync(file))files.push(file);return files.map(path=>({path,sha256:sha(fs.readFileSync(path))}));}
+export function sourceHash(){return sha(JSON.stringify(sourceFiles()));}
