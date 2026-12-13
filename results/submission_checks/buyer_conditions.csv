@@ -1,0 +1,9 @@
+condition,description,assigned_per_cell,B0_Fixed,B1_Fixed,B2_Fixed,B0_AI,B1_AI,B2_AI
+normal,Normal,60,60,60,60,55,51,60
+receipt_transport_loss,Receipt connection lost,60,57,56,60,51,51,58
+settlement_response_loss,Settlement reply lost,60,0,1,60,2,0,54
+api_crash_after_settlement,Service exits after payment,60,0,0,60,0,0,54
+delivery_response_loss,Buyer reply lost,60,0,0,60,0,0,54
+facilitator_restart,Payment server restarts,60,0,58,60,0,7,58
+concurrent_same,"Concurrent, same authorization",60,60,59,60,51,49,59
+concurrent_distinct,"Concurrent, distinct authorizations",60,0,0,60,1,1,59

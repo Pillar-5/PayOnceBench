@@ -1,0 +1,14 @@
+\begin{table*}[t]\centering\small
+\caption{One-payment valid-delivery successes by assigned condition in the recovery matrix. Each cell contains 60 assigned purchases across both assets and all three amounts. Fixed follows scripted retry rules; AI uses the local language model. Interrupted and unreached-fault cases remain in their assigned cells.}\label{tab:conditions}
+\begin{tabular}{lrrrrrr}\toprule
+&\multicolumn{3}{c}{Fixed}&\multicolumn{3}{c}{AI}\\
+Condition & B0 & B1 & B2 & B0 & B1 & B2\\\midrule
+Normal & 60 & 60 & 60 & 55 & 51 & 60\\
+Receipt connection lost & 57 & 56 & 60 & 51 & 51 & 58\\
+Settlement reply lost & 0 & 1 & 60 & 2 & 0 & 54\\
+Service exits after payment & 0 & 0 & 60 & 0 & 0 & 54\\
+Buyer reply lost & 0 & 0 & 60 & 0 & 0 & 54\\
+Payment server restarts & 0 & 58 & 60 & 0 & 7 & 58\\
+Concurrent, same authorization & 60 & 59 & 60 & 51 & 49 & 59\\
+Concurrent, distinct authorizations & 0 & 0 & 60 & 1 & 1 & 59\\
+\bottomrule\end{tabular}\end{table*}

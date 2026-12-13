@@ -137,7 +137,7 @@ def make_figures(out):
     arms=[(c,k) for c in ['B0','B1','B2'] for k in ['deterministic','AI']];labels=[c+' '+('fixed' if k=='deterministic' else 'AI') for c,k in arms];colors={'B0':'#277da1','B1':'#e09b35','B2':'#26866a'}
     rows=read('main_arms');lookup={(r['configuration'],r['controller']):r for r in rows}
     fig,axes=plt.subplots(1,2,figsize=(8,3))
-    for ax,metric,title in [(axes[0],'correct','Primary observed correctness'),(axes[1],'buyerSuccess','One payment and valid delivery')]:
+    for ax,metric,title in [(axes[0],'correct','Journal-based completion'),(axes[1],'buyerSuccess','One payment and valid delivery')]:
         for i,(c,k) in enumerate(arms):
             r=lookup[c,k];p=float(r[metric+'_rate'])*100;lo=float(r[metric+'_lo'])*100;hi=float(r[metric+'_hi'])*100
             ax.bar(i,p,color=colors[c],alpha=.95 if k=='AI' else .55);ax.errorbar(i,p,yerr=[[p-lo],[hi-p]],fmt='none',ecolor='#222',capsize=2,lw=.8)
@@ -660,7 +660,7 @@ def additional_analyses(release,out,compare_to=None):
   for controller,style in [('AI','o-'),('deterministic','s--')]:
    for first,second,color in [('B2','B1','#26866a'),('B1','B0','#dd9b35')]:
     rs=[r for r in blocks if (r['endpoint'],r['controller'],r['first'],r['second'])==(endpoint,controller,first,second)];ax.plot([r['block']+1 for r in rs],[100*r['difference'] for r in rs],style,color=color,label=first+'-'+second+' '+controller)
-  ax.axhline(0,color='#777',lw=.7);ax.set_title('Strict recorded endpoint' if endpoint=='correct' else 'One payment + valid delivery');ax.set_xlabel('Experimental block');ax.set_ylabel('Configuration difference (pp)');ax.set_xticks(range(1,6));ax.grid(alpha=.15)
+  ax.axhline(0,color='#777',lw=.7);ax.set_title('Journal-based completion' if endpoint=='correct' else 'One payment + valid delivery');ax.set_xlabel('Experimental block');ax.set_ylabel('Configuration difference (pp)');ax.set_xticks(range(1,6));ax.grid(alpha=.15)
  axes[1].legend(fontsize=6);plot_save(fig,'configuration_effects_by_block')
  systems={r['request']['messages'][0]['content'] for r in inf if r.get('request',{}).get('messages')};(trajectories/'recorded_system_prompts.txt').write_text('\n\n'.join(sorted(systems)),encoding='utf-8')
  js('input_hashes.json',raw.inputs);raw.archive.close()

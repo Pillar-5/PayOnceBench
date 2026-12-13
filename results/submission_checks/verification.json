@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "condition_cells": 48,
+  "condition_rows": 8,
+  "signature_error_case": "followup_baseline_0_USDC_B3_deterministic_concurrent_same",
+  "signature_error_response_count": 6,
+  "retained_response_body_sha256": [
+    "9c41b95f4570ff5dde5b92ae472d9ab8d0b3ef171a2ac36e3a4a57664d0dd7fb"
+  ],
+  "exclusion_pair_fields": {
+    "assetId": "USDC",
+    "condition": "concurrent_same",
+    "blockIndex": "0"
+  },
+  "main_results_unchanged": true,
+  "analysis_role": "Exploratory sensitivity to one retained signature-verification-error pair; full assigned comparison remains primary.",
+  "inputs": {
+    "results/recovery/tables/main_conditions.csv": "a4740b1386bf69ef4cb1f6254a00e54480758d69faf5d504a486181deb8b0223",
+    "results/instrumented/paid_episodes.csv": "ce5275c3d871afc8d398de7ad42562a483caab8d5a8e20fc82c4759f5474ce23",
+    "data/instrumented/client.jsonl": "88100bb41b574a9b7e482151137ef3fa0a895305d08b49d23c3ea7e74c077f58"
+  }
+}

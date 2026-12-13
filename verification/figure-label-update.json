@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "original_main_tables_identical": 49,
+  "original_decision_tables_identical": 21,
+  "independent_assertions": 35159,
+  "change": "Figure titles now name the journal-based endpoint explicitly; measurements and analytical tables are unchanged.",
+  "analysis_sha256": "6e3c4b86a7d70bd8fbb3b7616f5593c3a49e127b26375370c466ce6092315b16"
+}
