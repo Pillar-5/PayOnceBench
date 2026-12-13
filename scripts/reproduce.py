@@ -32,3 +32,5 @@ a.close();b.close()
 report={'status':'PASS','identical_principal_csv_tables':len(comparisons),'identical_excel_cells':cells,'tables':comparisons}
 (OUT/'reproduction-verification.json').write_text(json.dumps(report,indent=2))
 print(json.dumps({k:v for k,v in report.items() if k!='tables'}))
+
+run(ROOT/'scripts/verify_reproduction.py','--output',OUT)

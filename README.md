@@ -27,7 +27,7 @@ python -m venv .venv
 
 On Linux or macOS, use `.venv/bin/python` in place of `.venv\Scripts\python`. In Visual Studio, select the same environment and run `scripts/reproduce.py` with the repository as the working directory.
 
-Outputs are written to `reproduced/`, including CSV tables, Excel workbooks, PDF and PNG figures, and verification reports. The runner compares regenerated analytical tables with `results/`. Workbook comparisons use cell values because XLSX container timestamps can differ.
+Outputs are written to `reproduced/`, including CSV tables, Excel workbooks, PDF and PNG figures, and verification reports. The runner compares every regenerated CSV table and derived Excel workbook with `results/`. A separate `scripts/verify_reproduction.py` entry point can repeat these comparisons without rerunning the analysis. Workbook comparisons use cell values because XLSX container timestamps can differ.
 
 ## Verify blockchain evidence
 
